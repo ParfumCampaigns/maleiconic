@@ -1,768 +1,367 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Laurent Ashby | MaleIconic Wiki</title>
-  <meta name="description" content="Laurent Ashby, editor of The Permanent: exploring the history, people, houses and enduring craft of perfumery.">
-  <meta property="og:title" content="Laurent Ashby | MaleIconic Wiki">
-  <meta property="og:description" content="The story and perspective of Laurent Ashby, editor of The Permanent and a student of fragrance history and culture.">
-  <meta property="og:image" content="https://pub-cdaeb481d3d440e4b3768ef0772387bd.r2.dev/Laurent-Ashby.png">
-
-  <style>
-    :root {
-      --ink: #171717;
-      --muted: #666;
-      --line: #dedede;
-      --paper: #fff;
-      --soft: #f6f6f6;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.75;
-    }
-
-    a {
-      color: #222;
-      text-decoration: underline;
-      text-decoration-color: #999;
-      text-underline-offset: 3px;
-    }
-
-    a:hover { color: #777; }
-
-    .page {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 42px 28px 70px;
-    }
-
-    .masthead {
-      border-bottom: 3px solid #171717;
-      padding-bottom: 15px;
-      margin-bottom: 34px;
-    }
-
-    .brand {
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 5px;
-      text-transform: uppercase;
-    }
-
-    .masthead-note {
-      color: var(--muted);
-      font-family: Arial, sans-serif;
-      font-size: 11px;
-      letter-spacing: 2px;
-      margin-top: 7px;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      font-size: clamp(38px, 6vw, 62px);
-      line-height: 1.05;
-      margin: 0 0 12px;
-      letter-spacing: -1.5px;
-    }
-
-    .subtitle {
-      color: #555;
-      font-size: 19px;
-      font-style: italic;
-      margin-bottom: 30px;
-    }
-
-    .intro {
-      font-size: 19px;
-      line-height: 1.8;
-      max-width: 900px;
-      margin-bottom: 36px;
-    }
-
-    .infobox {
-      float: right;
-      width: 310px;
-      margin: 0 0 28px 34px;
-      border: 1px solid #ccc;
-      background: #fafafa;
-      padding: 10px;
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-      line-height: 1.55;
-    }
-
-    .portrait {
-      width: 100%;
-      display: block;
-      filter: grayscale(100%);
-      margin-bottom: 10px;
-    }
-
-    .infobox-title {
-      font-family: Georgia, serif;
-      font-size: 21px;
-      font-weight: bold;
-      text-align: center;
-      margin: 8px 0 12px;
-    }
-
-    .info-row {
-      border-top: 1px solid #ddd;
-      padding: 8px 2px;
-    }
-
-    .info-label {
-      display: block;
-      font-weight: bold;
-      color: #444;
-      margin-bottom: 2px;
-    }
-
-    .caption {
-      color: #666;
-      font-size: 11px;
-      text-align: center;
-      margin: 5px 0 10px;
-    }
-
-    .contents {
-      background: var(--soft);
-      border: 1px solid var(--line);
-      padding: 18px 24px;
-      margin: 30px 0;
-      max-width: 440px;
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-    }
-
-    .contents-title {
-      font-weight: bold;
-      font-size: 15px;
-      margin-bottom: 8px;
-    }
-
-    .contents ol {
-      margin: 0;
-      padding-left: 22px;
-    }
-
-    .contents li { margin: 4px 0; }
-
-    h2 {
-      clear: both;
-      font-size: 29px;
-      line-height: 1.2;
-      margin: 48px 0 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid #bbb;
-    }
-
-    h3 {
-      font-size: 21px;
-      margin: 30px 0 10px;
-    }
-
-    p { margin: 0 0 18px; }
-
-    .pullquote {
-      border-left: 4px solid #222;
-      padding: 12px 22px;
-      margin: 28px 0;
-      font-size: 22px;
-      line-height: 1.5;
-      font-style: italic;
-      background: #f8f8f8;
-    }
-
-    .story-panel {
-      background: #f7f7f7;
-      border: 1px solid #ddd;
-      padding: 25px 28px;
-      margin: 28px 0;
-    }
-
-    .story-panel h3 {
-      margin-top: 0;
-      font-size: 24px;
-    }
-
-    .house-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px 22px;
-      margin: 20px 0 28px;
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-    }
-
-    .house-grid a {
-      display: block;
-      padding: 8px 0;
-      border-bottom: 1px solid #e3e3e3;
-    }
-
-    .note {
-      color: #666;
-      font-size: 13px;
-      font-style: italic;
-    }
-
-    .references {
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-      line-height: 1.7;
-    }
-
-    .references li { margin-bottom: 8px; }
-
-    footer {
-      border-top: 2px solid #222;
-      margin-top: 55px;
-      padding-top: 18px;
-      color: #666;
-      font-family: Arial, sans-serif;
-      font-size: 11px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-
-    @media (max-width: 720px) {
-      .page { padding: 25px 18px 50px; }
-      .infobox {
-        float: none;
-        width: 100%;
-        max-width: 380px;
-        margin: 0 auto 28px;
-      }
-      .house-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .intro { font-size: 17px; }
-    }
-
-    @media (max-width: 420px) {
-      .house-grid { grid-template-columns: 1fr; }
-    }
-  </style>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Laurent Ashby",
-    "jobTitle": "Editor",
-    "description": "Editor of The Permanent, a register of perfume houses and a publication focused on fragrance history, makers and perfumery.",
-    "image": "https://pub-cdaeb481d3d440e4b3768ef0772387bd.r2.dev/Laurent-Ashby.png",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "The Permanent",
-      "url": "https://thepermanent.org/"
-    },
-    "knowsAbout": [
-      "Perfumery",
-      "Fragrance history",
-      "Perfume houses",
-      "Fragrance culture"
-    ]
+<html>
+  <head>
+    <title>Laurent Ashby | MaleIconic Wiki</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Laurent Ashby, editor of The Permanent, a register of perfume houses exploring fragrance history, heritage, makers and the people behind the bottle.">
+    <meta property="og:title" content="Laurent Ashby | MaleIconic Wiki">
+    <meta property="og:description" content="The story of Laurent Ashby, editor of The Permanent, his friendship with Olivier Creed and his perspective on the world of perfumery.">
+    <meta property="og:image" content="https://pub-cdaeb481d3d440e4b3768ef0772387bd.r2.dev/Laurent-Ashby.png">
+  </head>
+  <body id="laurent-ashby" class="wiki-page">
+    <style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #202122;
+    background: #fff;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 24px 60px 24px;
   }
-  </script>
-</head>
-
-<body>
-  <main class="page">
-
-    <header class="masthead">
-      <div class="brand">MaleIconic Wiki</div>
-      <div class="masthead-note">People · Influence · Craft · Legacy</div>
-    </header>
-
-    <h1>Laurent Ashby</h1>
-    <div class="subtitle">The Permanent · A life in the world of perfumery</div>
-
-    <aside class="infobox">
-      <img
-        class="portrait"
-        src="https://pub-cdaeb481d3d440e4b3768ef0772387bd.r2.dev/Laurent-Ashby.png"
-        alt="Portrait of Laurent Ashby"
-      >
-      <div class="caption">Laurent Ashby</div>
-      <div class="infobox-title">Laurent Ashby</div>
-
-      <div class="info-row">
-        <span class="info-label">Known for</span>
-        Editor of The Permanent
-      </div>
-      <div class="info-row">
-        <span class="info-label">Publication</span>
-        <a href="https://thepermanent.org/" target="_blank" rel="noopener">The Permanent</a>
-      </div>
-      <div class="info-row">
-        <span class="info-label">Birthplace</span>
-        London, England
-      </div>
-      <div class="info-row">
-        <span class="info-label">Background</span>
-        English and French heritage
-      </div>
-      <div class="info-row">
-        <span class="info-label">Based between</span>
-        London and New York
-      </div>
-      <div class="info-row">
-        <span class="info-label">Field</span>
-        Perfumery, fragrance history and culture
-      </div>
-    </aside>
-
-    <p class="intro">
-      In an industry where a fragrance can become famous while the people and
-      history behind it remain largely unknown, Laurent Ashby has taken a
-      different approach. As editor of <em>The Permanent</em>, he turns his
-      attention toward the houses, founders, makers, signatures and stories
-      that have shaped the world of perfume.
-    </p>
-
-    <p>
-      His perspective is not simply about what smells good today. It is about
-      understanding how a house came to exist, what makes its identity
-      recognizable, how its work fits into the wider history of perfumery,
-      and why certain fragrances endure long after the moment of their release.
-    </p>
-
-    <nav class="contents">
-      <div class="contents-title">Contents</div>
-      <ol>
-        <li><a href="#background">Background</a></li>
-        <li><a href="#permanent">The Permanent</a></li>
-        <li><a href="#olivier-creed">Laurent Ashby and Olivier Creed</a></li>
-        <li><a href="#silver-mountain-water">The Swiss Alps and Silver Mountain Water</a></li>
-        <li><a href="#fragrance-world">A view inside the fragrance world</a></li>
-        <li><a href="#editorial">An editorial philosophy</a></li>
-        <li><a href="#houses">The houses and makers</a></li>
-        <li><a href="#perspective">The lasting perspective</a></li>
-        <li><a href="#references">References</a></li>
-      </ol>
-    </nav>
-
-    <section id="background">
-      <h2>Background</h2>
-
-      <p>
-        Laurent Ashby's background bridges two important cultural centres
-        of European life: England and France. Born in London to an English
-        mother and French father, he divides his time between London and
-        New York.
-      </p>
-
-      <p>
-        That international perspective is particularly relevant in fragrance.
-        Perfumery has always crossed borders. Its traditions, raw materials,
-        commercial houses and creative influences have developed through
-        exchanges between countries, cultures and generations.
-      </p>
-
-      <p>
-        Ashby's interest in perfume extends beyond the finished bottle.
-        The people, histories and identities behind a fragrance are central
-        to the way he approaches the subject.
-      </p>
-    </section>
-
-    <section id="permanent">
-      <h2>The Permanent</h2>
-
-      <p>
-        <a href="https://thepermanent.org/" target="_blank" rel="noopener">
-          The Permanent
-        </a>
-        is a register of perfume houses. Its purpose is to document the
-        landscape of perfumery, giving readers a place to explore established
-        houses, contemporary brands and the wider world of fragrance.
-      </p>
-
-      <p>
-        Under Ashby's editorial direction, the publication looks at perfume
-        as a lasting craft rather than a disposable trend. The focus is on
-        heritage, creative identity, the evolution of fragrance houses and
-        the people whose work gives perfume its character.
-      </p>
-
-      <p>
-        The register reaches across several distinct parts of the industry:
-        historic perfumers, fashion and jewellery houses, beauty companies,
-        modern and niche fragrance brands, and the manufacturers and
-        specialist organisations working behind the bottle.
-      </p>
-
-      <h3>More than a list of fragrances</h3>
-
-      <p>
-        A directory can tell someone that a perfume exists. A serious
-        fragrance register should also help explain where it came from,
-        what tradition it belongs to, who helped shape it and how it fits
-        into the larger story of the industry.
-      </p>
-
-      <p>
-        That distinction is important. A perfume house is more than a logo
-        or a product catalogue. Its identity is built over time through
-        creative decisions, signatures, reputation, consistency and the
-        people associated with its work.
-      </p>
-
-      <h3>A considered approach to evaluation</h3>
-
-      <p>
-        The Permanent also applies a ten-point rating framework to fragrance.
-        Its published approach treats the upper end of the scale as
-        exceptional territory, with scores above 8.5 reserved for a small
-        number of fragrances.
-      </p>
-
-      <p>
-        The point of a demanding scale is to make distinctions meaningful.
-        When every fragrance is described as extraordinary, the language
-        loses its value. A more selective approach gives praise greater
-        weight.
-      </p>
-    </section>
-
-    <section id="olivier-creed">
-      <h2>Laurent Ashby and Olivier Creed: Friendship, Cigars and the World of Creed</h2>
-
-      <p>
-        Fragrance history is often told through launches, campaigns,
-        perfumers and business milestones. But some of its most interesting
-        stories are personal. They happen away from the advertising, away
-        from the retail counter and away from the finished fragrance.
-      </p>
-
-      <p>
-        One such connection was the friendship between Laurent Ashby and
-        Olivier Creed.
-      </p>
-
-      <div class="story-panel">
-        <h3>A friendship built around good cigars</h3>
-
-        <p>
-          Laurent and Olivier were friends for years. Cigars were one of
-          Olivier's known vices, and Laurent would bring him some of the
-          finest Cuban cigars. Neither man was a cigarette smoker, but both
-          appreciated a good cigar.
-        </p>
-
-        <p>
-          They would spend time together at
-          <a href="https://www.jjfox.co.uk/" target="_blank" rel="noopener">
-            James J. Fox
-          </a>
-          in London, one of the city's historic cigar destinations. It was
-          the sort of setting where conversation could move naturally
-          between personal interests, travel and the world of fragrance.
-        </p>
-
-        <p>
-          Their conversations included Olivier's love of skiing. Laurent,
-          by his own account, was not particularly good at it. But skiing
-          was something Olivier genuinely enjoyed, and the Swiss Alps
-          would become part of a story connected to one of the most
-          recognizable fragrances in the Creed collection.
-        </p>
-
-        <div class="pullquote">
-          Some fragrance stories begin long before the bottle exists.
-          Sometimes they begin with friendship, travel and a conversation
-          between two people.
-        </div>
-      </div>
-    </section>
-
-    <section id="silver-mountain-water">
-      <h2>The Swiss Alps and Silver Mountain Water</h2>
-
-      <p>
-        The connection between Olivier Creed's love of skiing and the
-        Swiss Alps is especially interesting because of the fragrance
-        that followed.
-      </p>
-
-      <p>
-        According to Laurent's recollection, a ski trip in the Swiss Alps
-        helped inspire
-        <a href="https://www.creedfragrance.com/" target="_blank" rel="noopener">
-          Silver Mountain Water
-        </a>,
-        introduced in 1995.
-      </p>
-
-      <p>
-        The fragrance is associated with a crisp, clean and elevated
-        interpretation of mountain air. Its name and identity evoke
-        snow-covered landscapes, alpine freshness and the atmosphere
-        of the mountains.
-      </p>
-
-      <p>
-        The story adds a personal dimension to the fragrance's history.
-        Rather than viewing Silver Mountain Water only as a commercial
-        release or a collection entry, it connects the perfume to an
-        experience in Olivier Creed's life and to a friendship that
-        Laurent remembers.
-      </p>
-
-      <p>
-        It is worth distinguishing the personal recollection from the
-        official fragrance story. The Swiss Alps connection is presented
-        here as Laurent's account of the inspiration, not as a claim that
-        every detail of the fragrance's development is documented publicly.
-      </p>
-
-      <div class="pullquote">
-        A fragrance can preserve more than an aroma. It can preserve a
-        place, a memory and a moment in someone's life.
-      </div>
-
-      <h3>Remembering Olivier Creed</h3>
-
-      <p>
-        Olivier Creed's legacy is inseparable from the history and identity
-        of the House of Creed. His work and public presence helped shape
-        the house's place in modern luxury perfumery.
-      </p>
-
-      <p>
-        For Laurent, the connection was not simply an association with a
-        prominent fragrance name. It was a friendship, shared interests
-        and conversations that provide a more human view of a figure
-        whose name is recognized throughout the fragrance world.
-      </p>
-    </section>
-
-    <section id="fragrance-world">
-      <h2>A view inside the fragrance world</h2>
-
-      <p>
-        The fragrance industry is a complicated ecosystem. The names
-        consumers recognize are often only one part of the process.
-        Behind a finished perfume are creative directors, perfumers,
-        evaluators, ingredient suppliers, manufacturers, brand owners,
-        distributors and retailers.
-      </p>
-
-      <p>
-        Understanding that ecosystem requires more than familiarity with
-        popular releases. It means recognizing the difference between
-        a fragrance house, a fashion brand with a fragrance division,
-        an independent perfumer, a specialist manufacturer and a supplier
-        of aromatic materials.
-      </p>
-
-      <p>
-        The Permanent's register reflects this broader view. It places
-        different kinds of industry participants into a wider picture
-        of perfumery rather than treating every name as the same kind
-        of business.
-      </p>
-
-      <h3>The people behind the bottle</h3>
-
-      <p>
-        A fragrance's public identity may belong to a brand, but its
-        creation can involve a much wider group of specialists. The
-        technical and creative work behind a perfume is one of the
-        industry's least visible dimensions.
-      </p>
-
-      <p>
-        That is why a serious understanding of fragrance must include
-        not only the houses that sell perfume, but also the makers,
-        ingredient specialists and manufacturing organisations that
-        help bring it into existence.
-      </p>
-    </section>
-
-    <section id="editorial">
-      <h2>An editorial philosophy: History, identity and discernment</h2>
-
-      <p>
-        Ashby's approach is grounded in the belief that perfume deserves
-        to be understood in context. A fragrance should not be judged
-        solely by its launch campaign, its popularity or the reputation
-        of the name printed on the bottle.
-      </p>
-
-      <p>
-        The history of a house matters. So does the consistency of its
-        creative identity, the quality of its work and the contribution
-        of the people involved in making its fragrances.
-      </p>
-
-      <p>
-        This perspective also gives room to the distinction between
-        commercial success and artistic significance. A famous fragrance
-        is not automatically a great one, just as a lesser-known house
-        should not be dismissed simply because it lacks the reach of
-        a major luxury brand.
-      </p>
-
-      <p>
-        In a market crowded with launches and constant claims of
-        innovation, a historical and critical perspective can be useful.
-        It allows the reader to look beyond the immediate excitement
-        surrounding a release and consider its place in the longer
-        story of perfumery.
-      </p>
-    </section>
-
-    <section id="houses">
-      <h2>The houses and makers of perfumery</h2>
-
-      <p>
-        The following links represent selected houses and industry
-        organisations across the wider fragrance landscape. They are
-        included as useful points of reference, not as a claim that
-        Laurent personally worked with every organisation listed.
-      </p>
-
-      <h3>Heritage and historic perfumers</h3>
-      <div class="house-grid">
-        <a href="https://www.creedfragrance.com/" target="_blank" rel="noopener">Creed</a>
-        <a href="https://www.guerlain.com/" target="_blank" rel="noopener">Guerlain</a>
-        <a href="https://www.floris.com/" target="_blank" rel="noopener">Floris London</a>
-        <a href="https://www.penhaligons.com/" target="_blank" rel="noopener">Penhaligon's</a>
-        <a href="https://www.carons.com/" target="_blank" rel="noopener">Caron</a>
-        <a href="https://www.acquadiparma.com/" target="_blank" rel="noopener">Acqua di Parma</a>
-        <a href="https://www.santamarianovella.com/" target="_blank" rel="noopener">Santa Maria Novella</a>
-      </div>
-
-      <h3>Fashion and luxury houses</h3>
-      <div class="house-grid">
-        <a href="https://www.chanel.com/" target="_blank" rel="noopener">Chanel</a>
-        <a href="https://www.dior.com/" target="_blank" rel="noopener">Dior</a>
-        <a href="https://www.hermes.com/" target="_blank" rel="noopener">Hermès</a>
-        <a href="https://www.ysl.com/" target="_blank" rel="noopener">Yves Saint Laurent</a>
-        <a href="https://www.giorgioarmanibeauty-usa.com/" target="_blank" rel="noopener">Giorgio Armani</a>
-        <a href="https://www.tomfordbeauty.com/" target="_blank" rel="noopener">Tom Ford</a>
-        <a href="https://www.burberry.com/" target="_blank" rel="noopener">Burberry</a>
-        <a href="https://www.cartier.com/" target="_blank" rel="noopener">Cartier</a>
-        <a href="https://www.bulgari.com/" target="_blank" rel="noopener">Bvlgari</a>
-        <a href="https://www.givenchy.com/" target="_blank" rel="noopener">Givenchy</a>
-        <a href="https://www.gucci.com/" target="_blank" rel="noopener">Gucci</a>
-        <a href="https://www.dolcegabbana.com/" target="_blank" rel="noopener">Dolce &amp; Gabbana</a>
-        <a href="https://www.calvinklein.us/" target="_blank" rel="noopener">Calvin Klein</a>
-        <a href="https://www.jeanpaulgaultier.com/" target="_blank" rel="noopener">Jean Paul Gaultier</a>
-        <a href="https://www.isseymiyake.com/" target="_blank" rel="noopener">Issey Miyake</a>
-        <a href="https://www.davidoff.com/" target="_blank" rel="noopener">Davidoff</a>
-        <a href="https://www.chloe.com/" target="_blank" rel="noopener">Chloé</a>
-        <a href="https://www.azza ro.com/" target="_blank" rel="noopener">Azzaro</a>
-      </div>
-
-      <h3>Beauty and fragrance divisions</h3>
-      <div class="house-grid">
-        <a href="https://www.elizabetharden.com/" target="_blank" rel="noopener">Elizabeth Arden</a>
-        <a href="https://www.esteelauder.com/" target="_blank" rel="noopener">Estée Lauder</a>
-        <a href="https://www.clinique.com/" target="_blank" rel="noopener">Clinique</a>
-        <a href="https://www.lancome-usa.com/" target="_blank" rel="noopener">Lancôme</a>
-      </div>
-
-      <h3>Modern and niche fragrance houses</h3>
-      <div class="house-grid">
-        <a href="https://www.amouage.com/" target="_blank" rel="noopener">Amouage</a>
-        <a href="https://www.byredo.com/" target="_blank" rel="noopener">Byredo</a>
-        <a href="https://www.diptyqueparis.com/" target="_blank" rel="noopener">Diptyque</a>
-        <a href="https://www.fredericmalle.com/" target="_blank" rel="noopener">Editions de Parfums Frédéric Malle</a>
-        <a href="https://www.franciskurkdjian.com/" target="_blank" rel="noopener">Maison Francis Kurkdjian</a>
-        <a href="https://parfums-de-marly.com/" target="_blank" rel="noopener">Parfums de Marly</a>
-      </div>
-
-      <h3>Fragrance manufacturers and ingredient specialists</h3>
-      <div class="house-grid">
-        <a href="https://www.givaudan.com/" target="_blank" rel="noopener">Givaudan</a>
-        <a href="https://www.dsm-firmenich.com/" target="_blank" rel="noopener">dsm-firmenich</a>
-        <a href="https://www.iff.com/" target="_blank" rel="noopener">International Flavors &amp; Fragrances</a>
-        <a href="https://www.symrise.com/" target="_blank" rel="noopener">Symrise</a>
-      </div>
-
-      <p class="note">
-        This is a selected reference list of organisations in the
-        fragrance ecosystem. It is not an exhaustive directory.
-      </p>
-    </section>
-
-    <section id="perspective">
-      <h2>The lasting perspective</h2>
-
-      <p>
-        Laurent Ashby's work through The Permanent reflects a particular
-        way of looking at perfume: as a cultural and creative discipline
-        with a history worth preserving.
-      </p>
-
-      <p>
-        The industry is constantly changing. Houses are acquired, creative
-        leadership shifts, formulas evolve, new brands emerge and old
-        names are rediscovered. The stories behind fragrances can become
-        separated from the products themselves.
-      </p>
-
-      <p>
-        A register that documents houses, makers and histories gives those
-        stories a place to remain accessible. It offers readers something
-        more substantial than a list of new releases: a way to understand
-        the people, traditions and creative decisions that have shaped
-        the fragrance world.
-      </p>
-
-      <p>
-        The friendship with Olivier Creed adds another dimension to that
-        perspective. It is a reminder that the history of perfumery is
-        not only written in company archives and product launches. It is
-        also carried through personal relationships, shared experiences
-        and the memories of people who were there.
-      </p>
-    </section>
-
-    <section id="references">
-      <h2>References and further reading</h2>
-      <ol class="references">
-        <li>
-          <a href="https://thepermanent.org/" target="_blank" rel="noopener">
-            The Permanent
-          </a>
-          — Laurent Ashby's publication and perfume-house register.
-        </li>
-        <li>
-          <a href="https://www.creedfragrance.com/" target="_blank" rel="noopener">
-            House of Creed
-          </a>
-          — Official brand website and fragrance collection.
-        </li>
-        <li>
-          <a href="https://www.jjfox.co.uk/" target="_blank" rel="noopener">
-            James J. Fox
-          </a>
-          — Historic London cigar retailer.
-        </li>
-        <li>
-          Laurent Ashby's personal recollection of his friendship with
-          Olivier Creed, their shared appreciation of cigars, and the
-          Swiss Alps connection to Silver Mountain Water.
-        </li>
-      </ol>
-    </section>
-
-    <footer>
-      MaleIconic Wiki · Laurent Ashby · Profile
-    </footer>
-
-  </main>
-</body>
+  h1.page-title {
+    font-family: 'Linux Libertine', 'Georgia', serif;
+    font-size: 28px;
+    font-weight: normal;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 4px;
+    margin-bottom: 16px;
+    color: #000;
+  }
+  h2.section-header {
+    font-family: 'Linux Libertine', 'Georgia', serif;
+    font-size: 20px;
+    font-weight: normal;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 3px;
+    margin: 24px 0 10px 0;
+    color: #000;
+    clear: both;
+  }
+  p { margin-bottom: 12px; font-size: 15.5px; }
+  a { color: #0645ad; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .infobox {
+    float: right;
+    clear: right;
+    margin: 0 0 20px 24px;
+    border: 1px solid #a2a9b1;
+    background: #f8f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    width: 260px;
+  }
+  .infobox-title {
+    background: #cee0f2;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 8px;
+    border-bottom: 1px solid #a2a9b1;
+  }
+  .infobox-image {
+    text-align: center;
+    padding: 10px 8px 6px 8px;
+    border-bottom: 1px solid #a2a9b1;
+  }
+  .infobox-image img {
+    max-width: 220px;
+    width: 100%;
+    display: block;
+    margin: 0 auto 6px auto;
+    filter: grayscale(100%);
+  }
+  .infobox-image .caption {
+    font-size: 12px;
+    color: #54595d;
+    font-style: italic;
+  }
+  .infobox table { width: 100%; border-collapse: collapse; }
+  .infobox td {
+    padding: 4px 8px;
+    vertical-align: top;
+    border-top: 1px solid #eaecf0;
+    font-size: 13px;
+  }
+  .infobox td:first-child {
+    font-weight: bold;
+    color: #54595d;
+    white-space: nowrap;
+    width: 90px;
+  }
+  .toc {
+    background: #f8f9fa;
+    border: 1px solid #a2a9b1;
+    padding: 12px 16px;
+    display: inline-block;
+    margin: 0 0 18px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13.5px;
+    min-width: 200px;
+  }
+  .toc-title { font-weight: bold; text-align: center; margin-bottom: 6px; font-size: 14px; }
+  .toc ol { margin: 0; padding-left: 20px; }
+  .toc li { margin: 3px 0; }
+  .toc a { color: #0645ad; }
+  .references { font-family: Arial, Helvetica, sans-serif; font-size: 13px; line-height: 1.6; }
+  .references ol { padding-left: 24px; }
+  .references li { margin-bottom: 6px; color: #202122; }
+  .external-links { font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+  .external-links ul { padding-left: 24px; }
+  .external-links li { margin-bottom: 5px; }
+  .categories {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    border-top: 1px solid #a2a9b1;
+    margin-top: 30px;
+    padding-top: 8px;
+    color: #54595d;
+  }
+  .categories a { color: #0645ad; margin-right: 6px; }
+  .page-footer {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #54595d;
+    border-top: 1px solid #a2a9b1;
+    margin-top: 20px;
+    padding-top: 10px;
+    text-align: center;
+  }
+  .page-footer a { color: #0645ad; }
+  .clearfix::after { content: ""; display: table; clear: both; }
+  @media (max-width: 600px) {
+    .infobox { float: none; width: 100%; margin: 0 0 16px 0; }
+  }
+</style>
+
+<h1 class="page-title">Laurent Ashby</h1>
+<div class="clearfix">
+
+<div class="infobox">
+  <div class="infobox-title">Laurent Ashby</div>
+  <div class="infobox-image">
+    <img src="https://pub-cdaeb481d3d440e4b3768ef0772387bd.r2.dev/Laurent-Ashby.png" alt="Laurent Ashby" />
+    <div class="caption">Laurent Ashby, editor of The Permanent.</div>
+  </div>
+  <table border="0">
+    <tbody>
+      <tr><td>Nationality</td><td>British</td></tr>
+      <tr><td>Born</td><td>London, England</td></tr>
+      <tr><td>Heritage</td><td>English mother; French father</td></tr>
+      <tr><td>Based in</td><td>London and New York</td></tr>
+      <tr><td>Known for</td><td>Editor of The Permanent; fragrance history, perfume houses and industry knowledge</td></tr>
+      <tr><td>Publication</td><td><a href="https://thepermanent.org/" target="_blank" rel="noopener">The Permanent</a></td></tr>
+      <tr><td>Industry</td><td>Perfumery, fragrance and editorial</td></tr>
+      <tr><td>Notable association</td><td>Olivier Creed and the House of Creed</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="toc">
+  <div class="toc-title">Contents</div>
+  <ol>
+    <li><a href="#background">Background</a></li>
+    <li><a href="#permanent">The Permanent</a></li>
+    <li><a href="#fragrance-landscape">The fragrance landscape</a></li>
+    <li><a href="#olivier-creed">Olivier Creed and a personal friendship</a></li>
+    <li><a href="#silver-mountain-water">The Swiss Alps and Silver Mountain Water</a></li>
+    <li><a href="#fragrance-perspective">A perspective on perfumery</a></li>
+    <li><a href="#houses">Perfume houses and makers</a></li>
+    <li><a href="#legacy">The lasting record</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#external-links">External links</a></li>
+  </ol>
+</div>
+
+<p><strong>Laurent Ashby</strong> is a fragrance editor and the editor of <a href="https://thepermanent.org/" target="_blank" rel="noopener"><em>The Permanent</em></a>, a register of perfume houses dedicated to documenting the history, identity and people behind the world of perfumery. Born in London to an English mother and French father, Ashby divides his time between London and New York. His work reflects an international perspective on an industry whose history has been shaped by European heritage houses, fashion labels, independent perfumers, ingredient specialists and the people responsible for creating the fragrances that reach the public.</p>
+
+<p>Ashby's interest extends beyond the fragrance itself. His approach considers the history of the house, the people behind it, the development of its identity and the creative work that gives a perfume its place in the industry. His personal friendship with Olivier Creed also provides a rare human connection to one of the best-known names in luxury perfumery.</p>
+
+<h2 id="background" class="section-header">Background</h2>
+
+<p>Ashby was born in London to an English mother and French father, a background that connects him to two cultures with particularly deep histories in perfumery. France has long been central to the development of modern fine fragrance, while London has its own tradition of historic perfumers, specialist retailers and luxury houses.</p>
+
+<p>He divides his time between London and New York. That international perspective is reflected in the scope of <em>The Permanent</em>, which looks beyond a single national tradition or category of fragrance brand.</p>
+
+<p>Rather than approaching perfume exclusively as a consumer product, Ashby considers the industry as a network of histories, creative identities, businesses and individual makers. The finished fragrance is only one part of the story.</p>
+
+<h2 id="permanent" class="section-header">The Permanent</h2>
+
+<p><a href="https://thepermanent.org/" target="_blank" rel="noopener"><em>The Permanent</em></a> is a register of perfume houses edited by Ashby. The publication is concerned with the documentation of fragrance houses and the wider history of perfumery, including the heritage, creative identity and people associated with the names behind the bottle.</p>
+
+<p>The title reflects an editorial interest in what lasts. Fragrance is an industry driven by launches, seasonal releases, changing ownership and shifting consumer tastes. Yet the history of a perfume house often extends far beyond any individual product. Its identity is built through decades of creative decisions, signatures, founders, perfumers and the reputation it establishes with the public.</p>
+
+<p>The Permanent approaches that history as something worth recording. Its register brings together different parts of the fragrance world, including heritage perfumers, fashion and jewellery houses, beauty companies, modern and niche fragrance brands, and the manufacturers and specialists who work behind the scenes.</p>
+
+<p>This broader approach matters because the fragrance industry is not made up of perfume brands alone. The public may recognize the name on the bottle, but the creation of a fragrance can involve perfumers, evaluators, ingredient suppliers, laboratories, manufacturers and other specialists whose contributions are less visible.</p>
+
+<p>The Permanent gives readers a way to explore that wider landscape and understand the different roles played by the organisations and individuals involved.</p>
+
+<h2 id="fragrance-landscape" class="section-header">The fragrance landscape</h2>
+
+<p>Perfumery is an industry with a long memory. Some houses have histories stretching back centuries, while others have emerged from fashion, beauty, design or the independent fragrance movement. Their products may compete for the same customer, but their origins, business structures and creative traditions can be very different.</p>
+
+<p>A heritage perfumer, a fashion house with a fragrance division, an independent niche brand and a fragrance manufacturer are not interchangeable entities. Understanding those distinctions is part of understanding the industry itself.</p>
+
+<p>The Permanent's register reflects this breadth. It places established houses alongside contemporary names and gives attention to the makers and technical organisations whose work helps bring a fragrance to life.</p>
+
+<p>Its rating approach also reflects a preference for discernment rather than indiscriminate praise. The publication uses a ten-point fragrance scale, with scores above 8.5 treated as uncommon. A selective scale gives the highest ratings greater meaning and makes room for genuine differences in quality and achievement.</p>
+
+<h2 id="olivier-creed" class="section-header">Olivier Creed and a personal friendship</h2>
+
+<p>One of the more personal connections in Ashby's fragrance-world experience was his friendship with Olivier Creed. Their relationship extended over years and was not simply a professional acquaintance built around the fragrance business.</p>
+
+<p>They shared an appreciation for cigars. Olivier was known to enjoy them, and Laurent would bring him some of the finest Cuban cigars. Neither man smoked cigarettes, but both appreciated a good cigar and the ritual that came with it.</p>
+
+<p>They would spend time together at <a href="https://www.jjfox.co.uk/" target="_blank" rel="noopener">James J. Fox</a>, the historic cigar retailer in London. The shop provided a natural setting for conversation, and their discussions ranged across personal interests, travel and Olivier's enthusiasm for skiing.</p>
+
+<p>Olivier loved skiing. Laurent, by contrast, readily acknowledged that he was not particularly good at it. It was one of those differences that made their conversations personal rather than simply professional. Their shared interest in cigars and their conversations about travel and the mountains became part of Laurent's memories of Olivier.</p>
+
+<p>The story is a reminder that the people behind famous fragrance houses have lives and interests beyond the products associated with their names. The history of perfumery is not only found in company archives, advertisements and launch dates. It is also carried through friendships and personal recollections.</p>
+
+<h2 id="silver-mountain-water" class="section-header">The Swiss Alps and Silver Mountain Water</h2>
+
+<p>Among the most interesting parts of Laurent's recollection of Olivier Creed is the connection between skiing in the Swiss Alps and the inspiration for <a href="https://www.creedfragrance.com/" target="_blank" rel="noopener"><em>Silver Mountain Water</em></a>.</p>
+
+<p>According to Ashby's account, a ski trip in the Swiss Alps helped inspire the fragrance, which was introduced in 1995. The connection makes intuitive sense when considering the identity of the perfume: a fragrance built around an impression of mountain freshness, crisp air and the atmosphere of an alpine landscape.</p>
+
+<p>Silver Mountain Water became one of the recognizable names in the Creed collection. Its identity evokes snow-covered mountains and the clean, cool character associated with the high-altitude environment. The story of its inspiration gives that identity a more personal dimension.</p>
+
+<p>Rather than presenting the fragrance only as a product launch or a successful entry in a luxury collection, Laurent's recollection connects it to an experience in Olivier's life. It brings together Olivier's love of skiing, the Swiss Alps and the creative process that eventually produced a fragrance whose name continues to evoke that landscape.</p>
+
+<p>The distinction is important: the Swiss Alps account is presented here as Laurent's personal recollection of the inspiration, not as a claim that every detail of the fragrance's development has been independently documented.</p>
+
+<p>There is something particularly compelling about that connection. A place can become an idea; an experience can become an atmosphere; and an atmosphere can eventually become a fragrance. The finished bottle may be experienced by thousands of people who have never heard the story behind it.</p>
+
+<p>For Ashby, the memory also links a major fragrance to a friendship that existed outside the public image of the House of Creed.</p>
+
+<h2 id="fragrance-perspective" class="section-header">A perspective on perfumery</h2>
+
+<p>Ashby's editorial perspective places history and context alongside the evaluation of individual fragrances. A perfume is not simply a collection of notes or a product competing for attention in a crowded market. It is also an expression of a house's identity and the work of the people who created it.</p>
+
+<p>That perspective requires an understanding of the different forces shaping the industry. The reputation of a historic house, the vision of an independent perfumer, the influence of fashion and the technical capabilities of fragrance manufacturers all contribute to the finished product.</p>
+
+<p>It also requires a degree of critical distance. Commercial popularity and creative achievement are not necessarily the same thing. A famous name does not automatically guarantee an exceptional fragrance, and a smaller house should not be dismissed simply because it has less public recognition.</p>
+
+<p>The Permanent's emphasis on documentation and selective evaluation reflects that distinction. It gives readers a framework for exploring fragrance beyond advertising language and launch-day excitement.</p>
+
+<h2 id="houses" class="section-header">Perfume houses and makers</h2>
+
+<p>The following selected organisations illustrate the range of the fragrance industry represented by the wider world of perfumery. They include historic perfume houses, luxury and fashion brands, contemporary fragrance labels and major fragrance manufacturers. This is a reference list, not a claim that Ashby personally worked with each organisation.</p>
+
+<p><strong>Heritage and historic perfumers</strong></p>
+<p>
+<a href="https://www.creedfragrance.com/" target="_blank" rel="noopener">Creed</a> &middot;
+<a href="https://www.guerlain.com/" target="_blank" rel="noopener">Guerlain</a> &middot;
+<a href="https://www.floris.com/" target="_blank" rel="noopener">Floris London</a> &middot;
+<a href="https://www.penhaligons.com/" target="_blank" rel="noopener">Penhaligon's</a> &middot;
+<a href="https://www.carons.com/" target="_blank" rel="noopener">Caron</a> &middot;
+<a href="https://www.acquadiparma.com/" target="_blank" rel="noopener">Acqua di Parma</a> &middot;
+<a href="https://www.santamarianovella.com/" target="_blank" rel="noopener">Santa Maria Novella</a>
+</p>
+
+<p><strong>Fashion and luxury houses</strong></p>
+<p>
+<a href="https://www.chanel.com/" target="_blank" rel="noopener">Chanel</a> &middot;
+<a href="https://www.dior.com/" target="_blank" rel="noopener">Dior</a> &middot;
+<a href="https://www.hermes.com/" target="_blank" rel="noopener">Herm&egrave;s</a> &middot;
+<a href="https://www.ysl.com/" target="_blank" rel="noopener">Yves Saint Laurent</a> &middot;
+<a href="https://www.tomfordbeauty.com/" target="_blank" rel="noopener">Tom Ford</a> &middot;
+<a href="https://www.burberry.com/" target="_blank" rel="noopener">Burberry</a> &middot;
+<a href="https://www.cartier.com/" target="_blank" rel="noopener">Cartier</a> &middot;
+<a href="https://www.bulgari.com/" target="_blank" rel="noopener">Bvlgari</a> &middot;
+<a href="https://www.givenchy.com/" target="_blank" rel="noopener">Givenchy</a> &middot;
+<a href="https://www.gucci.com/" target="_blank" rel="noopener">Gucci</a> &middot;
+<a href="https://www.dolcegabbana.com/" target="_blank" rel="noopener">Dolce &amp; Gabbana</a> &middot;
+<a href="https://www.calvinklein.us/" target="_blank" rel="noopener">Calvin Klein</a> &middot;
+<a href="https://www.jeanpaulgaultier.com/" target="_blank" rel="noopener">Jean Paul Gaultier</a> &middot;
+<a href="https://www.isseymiyake.com/" target="_blank" rel="noopener">Issey Miyake</a> &middot;
+<a href="https://www.davidoff.com/" target="_blank" rel="noopener">Davidoff</a> &middot;
+<a href="https://www.chloe.com/" target="_blank" rel="noopener">Chlo&eacute;</a> &middot;
+<a href="https://www.azzaro.com/" target="_blank" rel="noopener">Azzaro</a> &middot;
+<a href="https://www.giorgioarmanibeauty-usa.com/" target="_blank" rel="noopener">Giorgio Armani</a>
+</p>
+
+<p><strong>Beauty and fragrance divisions</strong></p>
+<p>
+<a href="https://www.elizabetharden.com/" target="_blank" rel="noopener">Elizabeth Arden</a> &middot;
+<a href="https://www.esteelauder.com/" target="_blank" rel="noopener">Est&eacute;e Lauder</a> &middot;
+<a href="https://www.clinique.com/" target="_blank" rel="noopener">Clinique</a> &middot;
+<a href="https://www.lancome-usa.com/" target="_blank" rel="noopener">Lanc&ocirc;me</a>
+</p>
+
+<p><strong>Modern and niche fragrance houses</strong></p>
+<p>
+<a href="https://www.amouage.com/" target="_blank" rel="noopener">Amouage</a> &middot;
+<a href="https://www.byredo.com/" target="_blank" rel="noopener">Byredo</a> &middot;
+<a href="https://www.diptyqueparis.com/" target="_blank" rel="noopener">Diptyque</a> &middot;
+<a href="https://www.fredericmalle.com/" target="_blank" rel="noopener">Editions de Parfums Fr&eacute;d&eacute;ric Malle</a> &middot;
+<a href="https://www.franciskurkdjian.com/" target="_blank" rel="noopener">Maison Francis Kurkdjian</a> &middot;
+<a href="https://parfums-de-marly.com/" target="_blank" rel="noopener">Parfums de Marly</a>
+</p>
+
+<p><strong>Fragrance manufacturers and ingredient specialists</strong></p>
+<p>
+<a href="https://www.givaudan.com/" target="_blank" rel="noopener">Givaudan</a> &middot;
+<a href="https://www.dsm-firmenich.com/" target="_blank" rel="noopener">dsm-firmenich</a> &middot;
+<a href="https://www.iff.com/" target="_blank" rel="noopener">International Flavors &amp; Fragrances</a> &middot;
+<a href="https://www.symrise.com/" target="_blank" rel="noopener">Symrise</a>
+</p>
+
+<h2 id="legacy" class="section-header">The lasting record</h2>
+
+<p>Laurent Ashby's work through The Permanent reflects an interest in preserving the history and identity of perfumery. The industry continually changes: companies evolve, ownership changes, creative direction moves between houses, and new brands enter a market with an increasingly crowded vocabulary of luxury and exclusivity.</p>
+
+<p>Against that movement, a register of perfume houses provides something more enduring. It records the names, histories and organisations that make up the industry and gives readers a way to understand how the world of fragrance has developed.</p>
+
+<p>His recollections of Olivier Creed add another layer to that work. The story of the Cuban cigars, the conversations at James J. Fox and Olivier's love of skiing in the Swiss Alps offers a personal view of a man whose name is closely associated with one of luxury perfumery's best-known houses.</p>
+
+<p>It also illustrates why fragrance history is worth preserving. The story behind a perfume may begin with a founder, a perfumer, a journey, a friendship or a particular place. Those details can be lost when the industry is reduced to products and marketing campaigns.</p>
+
+<p>For Ashby, the work of documenting perfume houses is ultimately about keeping those histories, identities and connections accessible.</p>
+
+</div>
+
+<h2 id="references" class="section-header">References</h2>
+<div class="references">
+  <ol>
+    <li id="ref1"><a rel="noopener" href="https://thepermanent.org/" target="_blank">The Permanent</a>. Official website and perfume-house register. Biographical and editorial information concerning Laurent Ashby.</li>
+    <li id="ref2"><a rel="noopener" href="https://www.creedfragrance.com/" target="_blank">House of Creed</a>. Official brand website and fragrance collection.</li>
+    <li id="ref3"><a rel="noopener" href="https://www.jjfox.co.uk/" target="_blank">James J. Fox</a>. Official website of the historic London cigar retailer.</li>
+    <li id="ref4">Laurent Ashby's personal recollection of his friendship with Olivier Creed, their shared appreciation of cigars, their conversations about skiing and the Swiss Alps connection to Silver Mountain Water.</li>
+  </ol>
+</div>
+
+<h2 id="external-links" class="section-header">External links</h2>
+<div class="external-links">
+  <ul>
+    <li><a rel="noopener" href="https://thepermanent.org/" target="_blank">The Permanent — Register of Perfume Houses</a></li>
+    <li><a rel="noopener" href="https://www.creedfragrance.com/" target="_blank">House of Creed</a></li>
+    <li><a rel="noopener" href="https://www.jjfox.co.uk/" target="_blank">James J. Fox — London</a></li>
+    <li><a rel="noopener" href="https://www.givaudan.com/" target="_blank">Givaudan</a></li>
+    <li><a rel="noopener" href="https://www.dsm-firmenich.com/" target="_blank">dsm-firmenich</a></li>
+    <li><a rel="noopener" href="https://www.iff.com/" target="_blank">International Flavors &amp; Fragrances</a></li>
+    <li><a rel="noopener" href="https://www.symrise.com/" target="_blank">Symrise</a></li>
+    <li><a rel="noopener" href="https://maleiconic.com/" target="_blank">MaleIconic</a></li>
+  </ul>
+</div>
+
+<div class="categories">
+  <strong>Categories:</strong>
+  <a href="#">British fragrance editors</a>
+  <a href="#">Perfumery</a>
+  <a href="#">Fragrance history</a>
+  <a href="#">Perfume industry</a>
+  <a href="#">The Permanent</a>
+</div>
+
+<div class="page-footer">
+  Documented and preserved by <a href="https://maleiconic.com">MaleIconic</a> as part of the <a href="https://malemodelindex.com/">Male Model Index</a> archival project.
+</div>
+
+  </body>
 </html>
