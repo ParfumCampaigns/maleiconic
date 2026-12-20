@@ -56,7 +56,8 @@
       background: #f8f9fa;
       font-family: Arial, Helvetica, sans-serif;
       font-size: 13px;
-      width: 260px;
+      width: 320px;
+      max-width: 100%;
     }
 
     .infobox-title {
@@ -91,20 +92,30 @@
     .infobox table {
       width: 100%;
       border-collapse: collapse;
+      table-layout: fixed;
     }
 
     .infobox td {
-      padding: 4px 8px;
+      padding: 6px 8px;
       vertical-align: top;
       border-top: 1px solid #eaecf0;
       font-size: 13px;
+      overflow-wrap: break-word;
     }
 
     .infobox td:first-child {
       font-weight: bold;
       color: #54595d;
-      white-space: nowrap;
-      width: 90px;
+      white-space: normal;
+      width: 38%;
+    }
+
+    .infobox td:last-child {
+      width: 62%;
+    }
+
+    .infobox td a {
+      overflow-wrap: anywhere;
     }
 
     .toc {
@@ -171,6 +182,7 @@
       .infobox {
         float: none;
         width: 100%;
+        max-width: 100%;
         margin: 0 0 16px;
       }
     }
@@ -201,7 +213,7 @@
       <tr><td>Investment influence</td><td>Warren Buffett and value investing</td></tr>
 
       <tr>
-        <td>Business associations &amp; private investment interests</td>
+        <td>Private investments</td>
         <td>
           <a href="https://houseofsalisbury.com/" target="_blank" rel="noopener">House of Salisbury</a>
           — Key private investor
