@@ -2,7 +2,7 @@ name: Update sitemap
 on:
   push:
     branches: [main]
-    paths: ["**.html", ".github/build_sitemap.py"]
+    paths: ["**.html", ".github/build_sitemap.py", ".github/notify_search_engines.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -30,3 +30,8 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Tell Bing and other IndexNow search engines
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: python3 .github/notify_search_engines.py "$BEFORE" "$AFTER"
