@@ -1,0 +1,32 @@
+name: Update sitemap
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", ".github/build_sitemap.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sitemap
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Rebuild sitemap.xml and save it if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 .github/build_sitemap.py
+            git add sitemap.xml
+            git diff --cached --quiet && { echo "No change"; exit 0; }
+            git commit -qm "Update sitemap.xml"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
