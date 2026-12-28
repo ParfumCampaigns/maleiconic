@@ -407,7 +407,7 @@ p {
 .ten-series {
   clear: both;
   margin: 22px 0 26px;
-  padding: 20px 22px 22px;
+  padding: 16px;
   background: #0d0d0d;
   border: 2px solid #c9a45c;
   box-shadow: inset 0 0 0 4px #0d0d0d, inset 0 0 0 5px #c9a45c;
@@ -417,48 +417,26 @@ p {
   margin: 0 0 16px;
   color: #e3c27a;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 32px;
+  font-size: 24px;
   font-weight: normal;
-  letter-spacing: 6px;
+  letter-spacing: 5px;
   text-align: center;
   text-transform: uppercase;
 }
 
-.ten-series-row {
-  display: flex;
-  gap: 16px;
-  max-width: 860px;
-  margin: 0 auto;
+.ten-series .gallery { margin: 0; }
+
+.ten-series .gallery figure {
+  background: #0d0d0d;
+  border-color: #c9a45c;
 }
 
-.ten-series-row + .ten-series-row { margin-top: 20px; }
-
-.ten-series-row figure {
-  flex: var(--r) 1 0;
-  min-width: 0;
-  margin: 0;
-}
-
-.ten-series-row img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.ten-series-row figcaption {
-  padding-top: 9px;
-  color: #e3c27a;
-  font-size: 15px;
-  text-align: center;
-}
-
-.ten-series-row figcaption a { color: #e3c27a; }
+.ten-series .gallery figcaption,
+.ten-series .gallery figcaption a { color: #e3c27a; }
 
 @media (max-width: 480px) {
-  .ten-series { padding: 16px 12px; }
-  .ten-series h3 { font-size: 24px; letter-spacing: 4px; }
-  .ten-series-row { gap: 8px; }
-  .ten-series-row figcaption { font-size: 12px; }
+  .ten-series { padding: 14px 10px; }
+  .ten-series h3 { font-size: 20px; }
 }
 </style>
 </head>
@@ -614,7 +592,7 @@ The best known face of the house is <a href="https://maleiconic.com/wiki/valenti
 
 <div class="ten-series" id="ten-series">
 <h3>10 Series</h3>
-<div class="ten-series-row">
+<div class="gallery">
   <figure style="--r:0.673">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-1/valentina-ross-with-a-dark-bob-and-a-cigarette-house-of-salisbury-camp.webp" width="460" height="683" alt="Valentina Ross with a dark bob and a cigarette, House of Salisbury campaign image">
     <figcaption><a href="https://maleiconic.com/wiki/valentina-ross.html">Valentina Ross</a></figcaption>
@@ -627,8 +605,6 @@ The best known face of the house is <a href="https://maleiconic.com/wiki/valenti
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/the-10-series-house-of-salisbury.webp" width="800" height="1421" alt="Woman with long brown hair crouching in a white top and leopard print heels, The 10 Series, House of Salisbury">
     <figcaption>The 10 Series</figcaption>
   </figure>
-</div>
-<div class="ten-series-row">
   <figure style="--r:0.802">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/paris-holmes-rancho-cucamonga-california-house-of-salisbury-contract-girl.webp" width="800" height="997" alt="Paris Holmes, RN, of Rancho Cucamonga, California with blonde hair in a black one-shoulder dress, House of Salisbury contract girl">
     <figcaption>Paris Holmes</figcaption>
@@ -641,8 +617,6 @@ The best known face of the house is <a href="https://maleiconic.com/wiki/valenti
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-1/jennifer-garcia-in-a-white-top-with-hedione-boilerplate-campaign-house.webp" width="460" height="575" alt="Jennifer Garcia in a white top with HEDIONE, Boilerplate campaign, House of Salisbury">
     <figcaption>Jennifer Garcia</figcaption>
   </figure>
-</div>
-<div class="ten-series-row">
   <figure style="--r:0.749">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/morph-be-picky-house-of-salisbury.webp" width="800" height="1068" alt="Candice Fox and Andrea Anderson in black dresses at a candlelit table, MORPH Be Picky campaign, House of Salisbury">
     <figcaption>Candice Fox and Andrea Anderson, MORPH Be Picky</figcaption>
