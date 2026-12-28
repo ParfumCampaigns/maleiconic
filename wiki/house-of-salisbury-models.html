@@ -404,6 +404,60 @@ p {
   .gallery { gap: 8px 6px; }
   .gallery figure { --h: 165; padding: 4px; }
 }
+.ten-series {
+  clear: both;
+  margin: 22px 0 26px;
+  padding: 20px 22px 22px;
+  background: #0d0d0d;
+  border: 2px solid #c9a45c;
+  box-shadow: inset 0 0 0 4px #0d0d0d, inset 0 0 0 5px #c9a45c;
+}
+
+.ten-series h3 {
+  margin: 0 0 16px;
+  color: #e3c27a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 32px;
+  font-weight: normal;
+  letter-spacing: 6px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.ten-series-row {
+  display: flex;
+  gap: 16px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.ten-series-row figure {
+  flex: var(--r) 1 0;
+  min-width: 0;
+  margin: 0;
+}
+
+.ten-series-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ten-series-row figcaption {
+  padding-top: 9px;
+  color: #e3c27a;
+  font-size: 15px;
+  text-align: center;
+}
+
+.ten-series-row figcaption a { color: #e3c27a; }
+
+@media (max-width: 480px) {
+  .ten-series { padding: 16px 12px; }
+  .ten-series h3 { font-size: 24px; letter-spacing: 4px; }
+  .ten-series-row { gap: 8px; }
+  .ten-series-row figcaption { font-size: 12px; }
+}
 </style>
 </head>
 
@@ -556,6 +610,24 @@ House of Salisbury campaigns begin with photographs of real people, many of them
 The best known face of the house is <a href="https://maleiconic.com/wiki/valentina-ross.html">Valentina Ross</a>, recognized by her dark bob and level stare.
 </p>
 
+<div class="ten-series" id="ten-series">
+<h3>10 Series</h3>
+<div class="ten-series-row">
+  <figure style="--r:0.673">
+    <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-1/valentina-ross-with-a-dark-bob-and-a-cigarette-house-of-salisbury-camp.webp" width="460" height="683" alt="Valentina Ross with a dark bob and a cigarette, House of Salisbury campaign image">
+    <figcaption><a href="https://maleiconic.com/wiki/valentina-ross.html">Valentina Ross</a></figcaption>
+  </figure>
+  <figure style="--r:0.667">
+    <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/madi-fontaine-10-series-house-of-salisbury-exclusive-contract-model.webp" width="800" height="1200" alt="Madi Fontaine with long brown hair and gold earrings in a white lace top, 10 Series, House of Salisbury exclusive contract model">
+    <figcaption>Madi Fontaine</figcaption>
+  </figure>
+  <figure style="--r:0.563">
+    <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/the-10-series-house-of-salisbury.webp" width="800" height="1421" alt="Woman with long brown hair crouching in a white top and leopard print heels, The 10 Series, House of Salisbury">
+    <figcaption>The 10 Series</figcaption>
+  </figure>
+</div>
+</div>
+
 <div class="gallery">
   <figure style="--r:0.750">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-1/lilith-holloway-in-a-mint-bikini-by-a-pool-house-of-salisbury-campaign-2.webp" width="460" height="613" alt="Lilith Holloway in a mint bikini by a pool, House of Salisbury campaign image">
@@ -580,10 +652,6 @@ The best known face of the house is <a href="https://maleiconic.com/wiki/valenti
   <figure style="--r:0.750">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-1/katarina-konig-in-a-pink-satin-blouse-in-a-car-in-hamburg-house-of-sal.webp" width="460" height="613" alt="Katarina König in a pink satin blouse in a car in Hamburg, House of Salisbury campaign image">
     <figcaption>Katarina König</figcaption>
-  </figure>
-  <figure style="--r:0.673">
-    <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-1/valentina-ross-with-a-dark-bob-and-a-cigarette-house-of-salisbury-camp.webp" width="460" height="683" alt="Valentina Ross with a dark bob and a cigarette, House of Salisbury campaign image">
-    <figcaption><a href="https://maleiconic.com/wiki/valentina-ross.html">Valentina Ross</a></figcaption>
   </figure>
   <figure style="--r:0.644">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-1/naomi-vance-in-a-red-top-on-stone-steps-house-of-salisbury-campaign-im.webp" width="460" height="714" alt="Naomi Vance in a red top on stone steps, House of Salisbury campaign image">
@@ -1018,10 +1086,6 @@ The best known face of the house is <a href="https://maleiconic.com/wiki/valenti
     <figcaption>MORPH, the poolside villa</figcaption>
   </figure>
   <figure style="--r:0.563">
-    <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/the-10-series-house-of-salisbury.webp" width="800" height="1421" alt="Woman with long brown hair crouching in a white top and leopard print heels, The 10 Series, House of Salisbury">
-    <figcaption>The 10 Series</figcaption>
-  </figure>
-  <figure style="--r:0.563">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/hannah-hamilton-eve-the-thank-you-note-campaign-house-of-salisbury.webp" width="800" height="1421" alt="Hannah Hamilton in a car at night holding a handwritten note about EVE, EVE parfum campaign image, House of Salisbury">
     <figcaption>Hannah Hamilton, EVE, the thank you note</figcaption>
   </figure>
@@ -1112,10 +1176,6 @@ The best known face of the house is <a href="https://maleiconic.com/wiki/valenti
   <figure style="--r:1.000">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/jada-deyo-west-hollywood-california-house-of-salisbury-exclusive-contract-girl.webp" width="800" height="800" alt="Jada Deyo of West Hollywood, California taking a mirror selfie in a white top and pink shorts, House of Salisbury exclusive contract girl">
     <figcaption>Jada Deyo, West Hollywood, California</figcaption>
-  </figure>
-  <figure style="--r:0.667">
-    <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/madi-fontaine-10-series-house-of-salisbury-exclusive-contract-model.webp" width="800" height="1200" alt="Madi Fontaine with long brown hair and gold earrings in a white lace top, 10 Series, House of Salisbury exclusive contract model">
-    <figcaption>Madi Fontaine, 10 Series</figcaption>
   </figure>
 </div>
 </section>
