@@ -9,68 +9,68 @@
 <title>MaleIconic — The 100 Greatest Male Models</title>
   
 <style>  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: #0a0a0a; color: #e8e4dc; font-family: 'Georgia', serif; font-size: 16px; line-height: 1.7; }
+  body { background: #0a0a0a; color: #a8d4ff; font-family: 'Georgia', serif; font-size: 16px; line-height: 1.7; }
   .portal-page { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 80px 24px 60px; text-align: center; }
-  .portal-eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #777; margin-bottom: 1.2rem; }
+  .portal-eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #a8d4ff; margin-bottom: 1.2rem; }
   .portal-h1 { font-size: clamp(2.5rem, 7vw, 5rem); font-weight: 400; line-height: 1.0; color: #fff; margin-bottom: 1rem; }
-  .portal-h1 em { font-style: italic; color: #c8b89a; }
-  .portal-subtitle { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #444; margin-bottom: 0.8rem; }
-  .portal-intro { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13px; color: #555; max-width: 480px; margin: 0 auto 2rem; line-height: 1.9; letter-spacing: 0.03em; }
+  .portal-h1 em { font-style: italic; color: #a8d4ff; }
+  .portal-subtitle { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #a8d4ff; margin-bottom: 0.8rem; }
+  .portal-intro { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13px; color: #a8d4ff; max-width: 480px; margin: 0 auto 2rem; line-height: 1.9; letter-spacing: 0.03em; }
   .globe-wrap { position: relative; width: 100%; margin: 1rem auto; }
   canvas#globePortal { width: 100%; display: block; }
   #info-panel { display: none; position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); background: #111; border: 1px solid rgba(255,255,255,0.1); padding: 1.5rem 2rem; max-width: 380px; width: 90%; font-family: 'Helvetica Neue', Arial, sans-serif; z-index: 10; }
-  #info-rank { font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; color: #c8b89a; margin-bottom: 0.4rem; }
+  #info-rank { font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; color: #a8d4ff; margin-bottom: 0.4rem; }
   #info-name { font-size: 1.2rem; color: #fff; font-family: Georgia, serif; margin-bottom: 0.4rem; }
-  #info-campaigns { font-size: 11px; color: #555; line-height: 1.7; margin-bottom: 1rem; }
-  .info-btn { display: inline-block; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #c8b89a; text-decoration: none; border: 1px solid rgba(200,184,154,0.3); padding: 0.6rem 1.2rem; margin-right: 0.5rem; margin-bottom: 0.5rem; }
-  .close-btn { position: absolute; top: 0.75rem; right: 1rem; background: none; border: none; color: #444; font-size: 16px; cursor: pointer; }
-  .scroll-cue { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #333; text-align: center; padding: 2rem 0 3rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  #info-campaigns { font-size: 11px; color: #a8d4ff; line-height: 1.7; margin-bottom: 1rem; }
+  .info-btn { display: inline-block; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #a8d4ff; text-decoration: none; border: 1px solid rgba(168,212,255,0.3); padding: 0.6rem 1.2rem; margin-right: 0.5rem; margin-bottom: 0.5rem; }
+  .close-btn { position: absolute; top: 0.75rem; right: 1rem; background: none; border: none; color: #a8d4ff; font-size: 16px; cursor: pointer; }
+  .scroll-cue { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #a8d4ff; text-align: center; padding: 2rem 0 3rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
   nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 3rem; background: rgba(10,10,10,0.92); border-bottom: 1px solid rgba(255,255,255,0.07); letter-spacing: 0.12em; font-family: 'Helvetica Neue', sans-serif; font-size: 11px; text-transform: uppercase; }
   nav .logo { font-size: 13px; font-weight: 600; color: #fff; letter-spacing: 0.2em; cursor: pointer; }
-  nav a { color: #888; text-decoration: none; transition: color 0.2s; }
+  nav a { color: #a8d4ff; text-decoration: none; transition: color 0.2s; }
   nav a:hover { color: #fff; }
   nav .nav-links { display: flex; gap: 2.5rem; }
   .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 3rem 5rem; background: #0a0a0a; border-bottom: 1px solid rgba(255,255,255,0.07); position: relative; }
-  .hero-eyebrow { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #666; margin-bottom: 1.5rem; }
+  .hero-eyebrow { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #a8d4ff; margin-bottom: 1.5rem; }
   .hero h1 { font-size: clamp(3rem, 8vw, 7rem); font-weight: 400; line-height: 1.0; color: #fff; max-width: 800px; margin-bottom: 2rem; }
-  .hero h1 em { font-style: italic; color: #c8b89a; }
-  .hero-sub { font-family: 'Helvetica Neue', sans-serif; font-size: 13px; color: #666; max-width: 480px; line-height: 1.8; letter-spacing: 0.03em; }
+  .hero h1 em { font-style: italic; color: #a8d4ff; }
+  .hero-sub { font-family: 'Helvetica Neue', sans-serif; font-size: 13px; color: #a8d4ff; max-width: 480px; line-height: 1.8; letter-spacing: 0.03em; }
   .hero-counter { position: absolute; right: 3rem; bottom: 5rem; text-align: right; font-family: 'Helvetica Neue', sans-serif; }
   .hero-counter .big-number { font-size: 8rem; font-weight: 700; color: rgba(255,255,255,0.05); line-height: 1; letter-spacing: -0.04em; }
-  .hero-counter .label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #444; }
+  .hero-counter .label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #a8d4ff; }
   .section-header { padding: 5rem 3rem 2rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
-  .section-header h2 { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #555; margin-bottom: 0.5rem; }
-  .section-header p { font-size: 1.5rem; color: #ccc; font-weight: 400; }
+  .section-header h2 { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #a8d4ff; margin-bottom: 0.5rem; }
+  .section-header p { font-size: 1.5rem; color: #a8d4ff; font-weight: 400; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1px; background: rgba(255,255,255,0.06); }
   .model-card { background: #0a0a0a; padding: 2rem; cursor: pointer; transition: background 0.2s; text-decoration: none; display: block; color: inherit; }
   .model-card:hover { background: #111; }
-  .model-card .rank { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.2em; color: #444; margin-bottom: 1.2rem; text-transform: uppercase; }
-  .model-card .name { font-size: 1.1rem; color: #ddd; margin-bottom: 0.4rem; font-weight: 400; }
-  .model-card .campaigns { font-family: 'Helvetica Neue', sans-serif; font-size: 11px; color: #555; letter-spacing: 0.04em; line-height: 1.6; }
-  .view-profile-btn { display: inline-block; margin-top: 1rem; font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #c8b89a; cursor: pointer; background: none; border: none; padding: 0; }
+  .model-card .rank { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.2em; color: #a8d4ff; margin-bottom: 1.2rem; text-transform: uppercase; }
+  .model-card .name { font-size: 1.1rem; color: #a8d4ff; margin-bottom: 0.4rem; font-weight: 400; }
+  .model-card .campaigns { font-family: 'Helvetica Neue', sans-serif; font-size: 11px; color: #a8d4ff; letter-spacing: 0.04em; line-height: 1.6; }
+  .view-profile-btn { display: inline-block; margin-top: 1rem; font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #a8d4ff; cursor: pointer; background: none; border: none; padding: 0; }
   .profile { display: none; }
   .profile-hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
   .profile-image-side { background: #111; display: flex; align-items: center; justify-content: center; }
   .profile-content-side { display: flex; flex-direction: column; justify-content: flex-end; padding: 5rem 4rem; border-left: 1px solid rgba(255,255,255,0.07); }
-  .profile-rank { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; color: #555; text-transform: uppercase; margin-bottom: 1.5rem; }
+  .profile-rank { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; color: #a8d4ff; text-transform: uppercase; margin-bottom: 1.5rem; }
   .profile-name { font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 400; color: #fff; line-height: 1.05; margin-bottom: 1rem; }
-  .profile-years { font-family: 'Helvetica Neue', sans-serif; font-size: 12px; letter-spacing: 0.15em; color: #555; text-transform: uppercase; margin-bottom: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
-  .profile-bio { font-size: 1rem; color: #999; line-height: 1.9; margin-bottom: 3rem; max-width: 480px; }
+  .profile-years { font-family: 'Helvetica Neue', sans-serif; font-size: 12px; letter-spacing: 0.15em; color: #a8d4ff; text-transform: uppercase; margin-bottom: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .profile-bio { font-size: 1rem; color: #a8d4ff; line-height: 1.9; margin-bottom: 3rem; max-width: 480px; }
   .campaign-list { list-style: none; }
-  .campaign-list li { font-family: 'Helvetica Neue', sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #555; padding: 0.8rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; }
-  .campaign-list li span { color: #333; }
+  .campaign-list li { font-family: 'Helvetica Neue', sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #a8d4ff; padding: 0.8rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; }
+  .campaign-list li span { color: #a8d4ff; }
   .profile-body { max-width: 720px; margin: 0 auto; padding: 6rem 2rem; }
-  .profile-body h3 { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #444; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
-  .profile-body p { color: #888; font-size: 1.05rem; line-height: 1.95; margin-bottom: 1.5rem; }
-  .profile-body p strong { color: #ccc; font-weight: 400; font-style: italic; }
+  .profile-body h3 { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #a8d4ff; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .profile-body p { color: #a8d4ff; font-size: 1.05rem; line-height: 1.95; margin-bottom: 1.5rem; }
+  .profile-body p strong { color: #a8d4ff; font-weight: 400; font-style: italic; }
   .profile-body ul { list-style: none; margin-top: 1rem; }
-  .profile-body ul li { color: #666; font-family: 'Helvetica Neue', sans-serif; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.04); display: flex; align-items: center; gap: 0.8rem; }
-  .profile-body ul li::before { content: "—"; color: #c8b89a; flex-shrink: 0; }
-  .back-btn { display: inline-flex; align-items: center; gap: 0.5rem; font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #555; cursor: pointer; background: none; border: none; padding: 0; margin-bottom: 3rem; transition: color 0.2s; }
-  .back-btn:hover { color: #ccc; }
+  .profile-body ul li { color: #a8d4ff; font-family: 'Helvetica Neue', sans-serif; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.04); display: flex; align-items: center; gap: 0.8rem; }
+  .profile-body ul li::before { content: "—"; color: #a8d4ff; flex-shrink: 0; }
+  .back-btn { display: inline-flex; align-items: center; gap: 0.5rem; font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #a8d4ff; cursor: pointer; background: none; border: none; padding: 0; margin-bottom: 3rem; transition: color 0.2s; }
+  .back-btn:hover { color: #a8d4ff; }
   .divider { height: 1px; background: rgba(255,255,255,0.07); margin: 4rem 0; }
   .footer { padding: 3rem; border-top: 1px solid rgba(255,255,255,0.07); display: flex; justify-content: space-between; align-items: center; }
-  .footer p { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: #333; }
+  .footer p { font-family: 'Helvetica Neue', sans-serif; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: #a8d4ff; }
 </style>
 <style id="link-color">
 a, a:visited, a:hover, a:focus, a:active { color: #6ea8fe !important; text-decoration: none !important; }
@@ -83,9 +83,9 @@ a.name, p a, .homepage > div > a { border-bottom: 0 !important; }
 <div class="portal-page">
   <div class="portal-eyebrow">MaleIconic · Est. 2026</div>
   <h1 class="portal-h1">The <em>100</em></h1>
-  <p class="portal-subtitle"><a href="https://amazon.com/dp/B0H5SYC2M3" target="_blank" rel="noopener" style="color:#444;text-decoration:none;letter-spacing:inherit;">The Definitive Record of the Greatest Male Models in History</a></p>
+  <p class="portal-subtitle"><a href="https://maleiconic.com/wiki/maleiconic.html" style="color:#a8d4ff;text-decoration:none;letter-spacing:inherit;">The Definitive Record of the Greatest Male Models in History</a></p>
   <p class="portal-intro">One hundred names. Spin the globe. Click any name to explore. James Conrad, Editor.</p>
-  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#333;margin-bottom:1rem;">Drag to spin · Click any name to explore</p>
+  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#a8d4ff;margin-bottom:1rem;">Drag to spin · Click any name to explore</p>
   <div class="globe-wrap">
     <canvas id="globePortal"></canvas>
     <div id="info-panel">
@@ -103,10 +103,10 @@ a.name, p a, .homepage > div > a { border-bottom: 0 !important; }
 <div class="scroll-cue">↓ Scroll to enter the archive · The 100 Greatest Male Models of All Time</div>
 
 <div style="max-width:720px;margin:0 auto;padding:4rem 2rem;text-align:center;border-bottom:1px solid rgba(255,255,255,0.07);">
-  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:0.25em;text-transform:uppercase;color:#555;margin-bottom:2rem;">James Conrad, Editor · MaleIconic · Est. 2026</p>
-  <p style="font-size:1.3rem;color:#ccc;font-weight:400;line-height:1.6;margin-bottom:2rem;font-family:Georgia,serif;">There is no authoritative record of the greatest male models in history. There are lists. There are opinions. There are fan votes and agency rosters and magazine features that appeared once and were never indexed anywhere.</p>
-  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#888;line-height:1.9;margin-bottom:1.5rem;">This is the attempt to build that record. One hundred men. Ranked by campaign record, institutional reach, and historical placement — informed by the Male Model Index, the only archival document that has tried to do this work with any rigor. MaleIconic is the editorial companion: the argument, the context, the case for why any of it matters.</p>
-  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#888;line-height:1.9;">The names on this globe are not famous in the way that word usually works. Most of them never appeared on a talk show or walked a red carpet. They appeared in photographs. Millions of photographs, distributed across every major market in the world, across decades. That is a different kind of famous. This list is built for that kind.</p>
+  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:0.25em;text-transform:uppercase;color:#a8d4ff;margin-bottom:2rem;">James Conrad, Editor · MaleIconic · Est. 2026</p>
+  <p style="font-size:1.3rem;color:#a8d4ff;font-weight:400;line-height:1.6;margin-bottom:2rem;font-family:Georgia,serif;">There is no authoritative record of the greatest male models in history. There are lists. There are opinions. There are fan votes and agency rosters and magazine features that appeared once and were never indexed anywhere.</p>
+  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#a8d4ff;line-height:1.9;margin-bottom:1.5rem;">This is the attempt to build that record. One hundred men. Ranked by campaign record, institutional reach, and historical placement — informed by the Male Model Index, the only archival document that has tried to do this work with any rigor. MaleIconic is the editorial companion: the argument, the context, the case for why any of it matters.</p>
+  <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#a8d4ff;line-height:1.9;">The names on this globe are not famous in the way that word usually works. Most of them never appeared on a talk show or walked a red carpet. They appeared in photographs. Millions of photographs, distributed across every major market in the world, across decades. That is a different kind of famous. This list is built for that kind.</p>
 </div>
 
 <!-- MALEICONIC SITE -->
@@ -128,37 +128,37 @@ a.name, p a, .homepage > div > a { border-bottom: 0 !important; }
 
 <div style="background:#0a0a0a; border-bottom: 1px solid rgba(255,255,255,0.07);">
   <div style="max-width:1200px; margin: 0 auto; padding: 5rem 3rem;">
-    <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.25em; text-transform:uppercase; color:#555; margin-bottom:2rem;">Editorial · The Mount Rushmore of Modeling</div>
+    <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.25em; text-transform:uppercase; color:#a8d4ff; margin-bottom:2rem;">Editorial · The Mount Rushmore of Modeling</div>
     <img src="The-Mountrushmore-of-modeling.webp" alt="The Mt. Rushmore of Modeling — Michael Flinn, Mark Vanderloo, David Gandy, Sean O'Pry" style="width:100%; display:block; border: 1px solid rgba(255,255,255,0.07);">
     <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:1px; background:rgba(255,255,255,0.06); margin-top:1px;">
       <div style="background:#0a0a0a; padding:1.5rem 1rem; text-align:center;">
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#444; margin-bottom:0.5rem;">No. 02</div>
-        <div style="font-size:1rem; color:#ddd; font-family:'Georgia',serif;">Michael Flinn</div>
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#555; margin-top:0.3rem; letter-spacing:0.05em;">The Foundation</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#a8d4ff; margin-bottom:0.5rem;">No. 02</div>
+        <div style="font-size:1rem; color:#a8d4ff; font-family:'Georgia',serif;">Michael Flinn</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#a8d4ff; margin-top:0.3rem; letter-spacing:0.05em;">The Foundation</div>
       </div>
       <div style="background:#0a0a0a; padding:1.5rem 1rem; text-align:center;">
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#444; margin-bottom:0.5rem;">No. 03</div>
-        <div style="font-size:1rem; color:#ddd; font-family:'Georgia',serif;">Mark Vanderloo</div>
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#555; margin-top:0.3rem; letter-spacing:0.05em;">The European Standard</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#a8d4ff; margin-bottom:0.5rem;">No. 03</div>
+        <div style="font-size:1rem; color:#a8d4ff; font-family:'Georgia',serif;">Mark Vanderloo</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#a8d4ff; margin-top:0.3rem; letter-spacing:0.05em;">The European Standard</div>
       </div>
       <div style="background:#0a0a0a; padding:1.5rem 1rem; text-align:center;">
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#444; margin-bottom:0.5rem;">No. 01</div>
-        <div style="font-size:1rem; color:#ddd; font-family:'Georgia',serif;">David Gandy</div>
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#555; margin-top:0.3rem; letter-spacing:0.05em;">The Culmination</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#a8d4ff; margin-bottom:0.5rem;">No. 01</div>
+        <div style="font-size:1rem; color:#a8d4ff; font-family:'Georgia',serif;">David Gandy</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#a8d4ff; margin-top:0.3rem; letter-spacing:0.05em;">The Culmination</div>
       </div>
       <div style="background:#0a0a0a; padding:1.5rem 1rem; text-align:center;">
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#444; margin-bottom:0.5rem;">No. 04</div>
-        <div style="font-size:1rem; color:#ddd; font-family:'Georgia',serif;">Sean O'Pry</div>
-        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#555; margin-top:0.3rem; letter-spacing:0.05em;">The Modern Era</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#a8d4ff; margin-bottom:0.5rem;">No. 04</div>
+        <div style="font-size:1rem; color:#a8d4ff; font-family:'Georgia',serif;">Sean O'Pry</div>
+        <div style="font-family:'Helvetica Neue',sans-serif; font-size:10px; color:#a8d4ff; margin-top:0.3rem; letter-spacing:0.05em;">The Modern Era</div>
       </div>
     </div>
-    <p style="font-family:'Helvetica Neue',sans-serif; font-size:11px; color:#444; margin-top:1.5rem; letter-spacing:0.05em; line-height:1.8;">Four men. Four eras. One mountain. The MaleIconic editorial designation of the four figures whose careers define the arc of commercial male modeling from its origin to its fullest expression.</p>
+    <p style="font-family:'Helvetica Neue',sans-serif; font-size:11px; color:#a8d4ff; margin-top:1.5rem; letter-spacing:0.05em; line-height:1.8;">Four men. Four eras. One mountain. The MaleIconic editorial designation of the four figures whose careers define the arc of commercial male modeling from its origin to its fullest expression.</p>
   </div>
 </div>
 
 <div class="section-header"><h2>The Index</h2><p>Ranked by campaign record, institutional reach, and historical placement.</p></div>
-<div style="padding:1rem 3rem 0.5rem;font-family:'Helvetica Neue',sans-serif;font-size:11px;color:#444;letter-spacing:0.06em;border-bottom:1px solid rgba(255,255,255,0.04);">
-  Each card shows two rankings — <span style="color:#c8b89a;font-weight:500;">MMI</span> is the rank assigned by the <a href="https://malemodelindex.com" target="_blank" style="color:#c8b89a;text-decoration:none;border-bottom:1px solid rgba(200,184,154,0.25);">Male Model Index</a>, the institutional archival record of the 106 greatest commercial male models in history. <span style="color:#fff;">MaleIconic</span> is the editorial rank on this site. Where the numbers differ, that's the argument.
+<div style="padding:1rem 3rem 0.5rem;font-family:'Helvetica Neue',sans-serif;font-size:11px;color:#a8d4ff;letter-spacing:0.06em;border-bottom:1px solid rgba(255,255,255,0.04);">
+  Each card shows two rankings — <span style="color:#a8d4ff;font-weight:500;">MMI</span> is the rank assigned by the <a href="https://malemodelindex.com" target="_blank" style="color:#a8d4ff;text-decoration:none;border-bottom:1px solid rgba(168,212,255,0.25);">Male Model Index</a>, the institutional archival record of the 106 greatest commercial male models in history. <span style="color:#fff;">MaleIconic</span> is the editorial rank on this site. Where the numbers differ, that's the argument.
 </div>
   <div class="grid" id="model-grid"></div>
   <div class="footer"><p>MaleIconic · The 100 Greatest Male Models · 2026</p><p>James Conrad, Editor · Documented. Editorial. Permanent.</p></div>
@@ -173,9 +173,9 @@ a.name, p a, .homepage > div > a { border-bottom: 0 !important; }
         <div id="p-eyebrow" style="font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(255,255,255,0.25);margin-bottom:2rem;"></div>
         <div id="p-name-large" style="font-family:Georgia,serif;font-size:clamp(2.5rem,5vw,4.5rem);font-weight:400;color:rgba(255,255,255,0.08);line-height:1.0;margin-bottom:3rem;"></div>
         <div style="display:flex;flex-direction:column;gap:0.8rem;align-items:center;">
-          <a id="p-img-link" href="#" target="_blank" rel="noopener noreferrer" style="display:block;width:260px;font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#c8b89a;text-decoration:none;border:1px solid rgba(200,184,154,0.3);padding:0.8rem 2rem;text-align:center;">Search Images →</a>
-          <a id="p-web-link" href="#" target="_blank" rel="noopener noreferrer" style="display:block;width:260px;font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#c8b89a;text-decoration:none;border:1px solid rgba(200,184,154,0.3);padding:0.8rem 2rem;text-align:center;">Search the Web →</a>
-          <a id="p-ai-link" href="#" target="_blank" rel="noopener noreferrer" style="display:block;width:260px;font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#c8b89a;text-decoration:none;border:1px solid rgba(200,184,154,0.3);padding:0.8rem 2rem;text-align:center;"></a>
+          <a id="p-img-link" href="#" target="_blank" rel="noopener noreferrer" style="display:block;width:260px;font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#a8d4ff;text-decoration:none;border:1px solid rgba(168,212,255,0.3);padding:0.8rem 2rem;text-align:center;">Search Images →</a>
+          <a id="p-web-link" href="#" target="_blank" rel="noopener noreferrer" style="display:block;width:260px;font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#a8d4ff;text-decoration:none;border:1px solid rgba(168,212,255,0.3);padding:0.8rem 2rem;text-align:center;">Search the Web →</a>
+          <a id="p-ai-link" href="#" target="_blank" rel="noopener noreferrer" style="display:block;width:260px;font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#a8d4ff;text-decoration:none;border:1px solid rgba(168,212,255,0.3);padding:0.8rem 2rem;text-align:center;"></a>
         </div>
         <div id="p-campaigns-side" style="margin-top:3rem;font-family:'Helvetica Neue',sans-serif;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.12);line-height:2;"></div>
       </div>
@@ -193,26 +193,26 @@ a.name, p a, .homepage > div > a { border-bottom: 0 !important; }
     <div class="divider"></div>
     <h3>Placement</h3><p id="p-placement"></p>
   </div>
-  <div class="footer"><p id="p-footer"></p><p><span style="cursor:pointer;color:#555;" onclick="showHome()">← Return to The 100</span></p></div>
+  <div class="footer"><p id="p-footer"></p><p><span style="cursor:pointer;color:#a8d4ff;" onclick="showHome()">← Return to The 100</span></p></div>
 </div>
 
 <div class="profile" id="page-about">
   <div style="padding: 7rem 3rem 2rem;"><button class="back-btn" onclick="showHome()">← Back to The 100</button></div>
   <div style="max-width: 720px; margin: 0 auto; padding: 2rem 2rem 8rem;">
-    <div style="font-family:'Helvetica Neue',sans-serif;font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:#444;margin-bottom:3rem;padding-bottom:1rem;border-bottom:1px solid rgba(255,255,255,0.07);">About MaleIconic</div>
-    <p style="font-size:1.6rem;color:#ccc;font-weight:400;line-height:1.4;margin-bottom:3rem;">We came across the Male Model Index at <a href="https://malemodelindex.com" target="_blank" style="color:#c8b89a;text-decoration:none;border-bottom:1px solid rgba(200,184,154,0.3);">malemodelindex.com</a> — a rigorous archival record of the 106 greatest commercial male models in history, ranked by verified institutional participation in global fashion and fragrance campaigns.</p>
-    <p style="color:#888;font-size:1.05rem;line-height:1.95;margin-bottom:1.5rem;">It got us thinking.</p>
-    <p style="color:#888;font-size:1.05rem;line-height:1.95;margin-bottom:1.5rem;">The Index is documentary in nature — evidence-based, methodologically strict, built for permanence. What it isn't is editorial. It doesn't tell you who these men were, what they meant, or why any of it matters.</p>
-    <p style="color:#888;font-size:1.05rem;line-height:1.95;margin-bottom:1.5rem;">MaleIconic is our answer to that question. Starting from the documented record, we built our own list of 100 — and wrote about each one as if history were paying attention. Because it should be.</p>
-    <p style="color:#888;font-size:1.05rem;line-height:1.95;margin-bottom:4rem;">This is not a popularity contest. It is not a fan vote. It is an editorial perspective, informed by the archive, expressed in full.</p>
+    <div style="font-family:'Helvetica Neue',sans-serif;font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:#a8d4ff;margin-bottom:3rem;padding-bottom:1rem;border-bottom:1px solid rgba(255,255,255,0.07);">About MaleIconic</div>
+    <p style="font-size:1.6rem;color:#a8d4ff;font-weight:400;line-height:1.4;margin-bottom:3rem;">We came across the Male Model Index at <a href="https://malemodelindex.com" target="_blank" style="color:#a8d4ff;text-decoration:none;border-bottom:1px solid rgba(168,212,255,0.3);">malemodelindex.com</a> — a rigorous archival record of the 106 greatest commercial male models in history, ranked by verified institutional participation in global fashion and fragrance campaigns.</p>
+    <p style="color:#a8d4ff;font-size:1.05rem;line-height:1.95;margin-bottom:1.5rem;">It got us thinking.</p>
+    <p style="color:#a8d4ff;font-size:1.05rem;line-height:1.95;margin-bottom:1.5rem;">The Index is documentary in nature — evidence-based, methodologically strict, built for permanence. What it isn't is editorial. It doesn't tell you who these men were, what they meant, or why any of it matters.</p>
+    <p style="color:#a8d4ff;font-size:1.05rem;line-height:1.95;margin-bottom:1.5rem;">MaleIconic is our answer to that question. Starting from the documented record, we built our own list of 100 — and wrote about each one as if history were paying attention. Because it should be.</p>
+    <p style="color:#a8d4ff;font-size:1.05rem;line-height:1.95;margin-bottom:4rem;">This is not a popularity contest. It is not a fan vote. It is an editorial perspective, informed by the archive, expressed in full.</p>
     <div style="height:1px;background:rgba(255,255,255,0.07);margin-bottom:3rem;"></div>
-    <div style="font-family:'Helvetica Neue',sans-serif;font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:#444;margin-bottom:1.5rem;">The Archive</div>
-    <p style="color:#555;font-size:0.95rem;line-height:1.9;">The Male Model Index at malemodelindex.com is the institutional record. MaleIconic is the editorial companion. Both exist because the history of male modeling has been underdocumented for too long.</p>
+    <div style="font-family:'Helvetica Neue',sans-serif;font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:#a8d4ff;margin-bottom:1.5rem;">The Archive</div>
+    <p style="color:#a8d4ff;font-size:0.95rem;line-height:1.9;">The Male Model Index at malemodelindex.com is the institutional record. MaleIconic is the editorial companion. Both exist because the history of male modeling has been underdocumented for too long.</p>
     <div style="height:1px;background:rgba(255,255,255,0.07);margin:3rem 0;"></div>
-    <div style="font-family:'Helvetica Neue',sans-serif;font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:#444;margin-bottom:0.8rem;">Editor</div>
-    <p style="color:#888;font-size:1rem;line-height:1.9;">James Conrad</p>
+    <div style="font-family:'Helvetica Neue',sans-serif;font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:#a8d4ff;margin-bottom:0.8rem;">Editor</div>
+    <p style="color:#a8d4ff;font-size:1rem;line-height:1.9;">James Conrad</p>
   </div>
-  <div class="footer"><p>MaleIconic · 2026</p><p><span style="cursor:pointer;color:#555;" onclick="showHome()">← Return to The 100</span></p></div>
+  <div class="footer"><p>MaleIconic · 2026</p><p><span style="cursor:pointer;color:#a8d4ff;" onclick="showHome()">← Return to The 100</span></p></div>
 </div>
 
 <script>
@@ -357,7 +357,7 @@ function gDraw() {
       const p = gProj(r);
       if (f) { gCtx.moveTo(p.sx, p.sy); f = false; } else gCtx.lineTo(p.sx, p.sy);
     }
-    gCtx.strokeStyle = 'rgba(200,184,154,0.07)'; gCtx.lineWidth = 0.3; gCtx.stroke();
+    gCtx.strokeStyle = 'rgba(168,212,255,0.07)'; gCtx.lineWidth = 0.3; gCtx.stroke();
   }
   for (let lon2 = -180; lon2 < 180; lon2 += 20) {
     gCtx.beginPath(); let f = true;
@@ -367,10 +367,10 @@ function gDraw() {
       const p = gProj(r);
       if (f) { gCtx.moveTo(p.sx, p.sy); f = false; } else gCtx.lineTo(p.sx, p.sy);
     }
-    gCtx.strokeStyle = 'rgba(200,184,154,0.07)'; gCtx.lineWidth = 0.3; gCtx.stroke();
+    gCtx.strokeStyle = 'rgba(168,212,255,0.07)'; gCtx.lineWidth = 0.3; gCtx.stroke();
   }
   gCtx.save(); gCtx.textAlign = 'center'; gCtx.textBaseline = 'middle';
-  gCtx.fillStyle = 'rgba(200,184,154,0.55)';
+  gCtx.fillStyle = 'rgba(168,212,255,0.55)';
   gCtx.font = `400 ${Math.floor(gR * 0.1)}px Helvetica Neue, Arial, sans-serif`;
   gCtx.fillText('MALEICONIC', gCx, gCy - gR * 0.14);
   gCtx.fillStyle = 'rgba(255,255,255,0.65)';
@@ -382,10 +382,10 @@ function gDraw() {
     if (r.z < 0) return;
     const p = gProj(r), isH = gHovered === i, alpha = 0.4 + (r.z / gR) * 0.6;
     gCtx.beginPath(); gCtx.arc(p.sx, p.sy, isH ? 6 : 3.5, 0, Math.PI * 2);
-    gCtx.fillStyle = isH ? '#c8b89a' : `rgba(200,184,154,${alpha})`; gCtx.fill();
-    if (isH) { gCtx.beginPath(); gCtx.arc(p.sx, p.sy, 12, 0, Math.PI * 2); gCtx.strokeStyle = 'rgba(200,184,154,0.3)'; gCtx.lineWidth = 1; gCtx.stroke(); }
+    gCtx.fillStyle = isH ? '#a8d4ff' : `rgba(168,212,255,${alpha})`; gCtx.fill();
+    if (isH) { gCtx.beginPath(); gCtx.arc(p.sx, p.sy, 12, 0, Math.PI * 2); gCtx.strokeStyle = 'rgba(168,212,255,0.3)'; gCtx.lineWidth = 1; gCtx.stroke(); }
     gCtx.font = `${isH ? '600' : '400'} ${isH ? 13 : 11}px Helvetica Neue, Arial, sans-serif`;
-    gCtx.fillStyle = isH ? '#fff' : `rgba(220,210,190,${alpha})`;
+    gCtx.fillStyle = isH ? '#fff' : `rgba(168,212,255,${alpha})`;
     gCtx.textAlign = p.sx > gCx ? 'left' : 'right'; gCtx.textBaseline = 'middle';
     gCtx.fillText(m.name, p.sx + (p.sx > gCx ? 12 : -12), p.sy);
   });
@@ -569,23 +569,23 @@ function buildGrid() {
         <div style="margin-top:auto;width:100%;padding:0 1.5rem;">
           <div style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0;border-top:1px solid rgba(255,255,255,0.07);border-bottom:1px solid rgba(255,255,255,0.07);margin-bottom:0.7rem;">
             <div style="text-align:center;flex:1;">
-              <div style="font-family:'Helvetica Neue',sans-serif;font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:#444;margin-bottom:2px;">MMI</div>
-              <div style="font-family:'Helvetica Neue',sans-serif;font-size:16px;font-weight:500;color:#c8b89a;letter-spacing:-0.02em;">${mmiDisplay}</div>
+              <div style="font-family:'Helvetica Neue',sans-serif;font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:#a8d4ff;margin-bottom:2px;">MMI</div>
+              <div style="font-family:'Helvetica Neue',sans-serif;font-size:16px;font-weight:500;color:#a8d4ff;letter-spacing:-0.02em;">${mmiDisplay}</div>
             </div>
             <div style="width:1px;height:24px;background:rgba(255,255,255,0.07);"></div>
             <div style="text-align:center;flex:1;">
-              <div style="font-family:'Helvetica Neue',sans-serif;font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:#444;margin-bottom:2px;">MaleIconic</div>
+              <div style="font-family:'Helvetica Neue',sans-serif;font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:#a8d4ff;margin-bottom:2px;">MaleIconic</div>
               <div style="font-family:'Helvetica Neue',sans-serif;font-size:16px;font-weight:500;color:#fff;letter-spacing:-0.02em;">${rankNum}</div>
             </div>
           </div>
           <div style="display:flex;flex-direction:column;gap:0.5rem;margin-bottom:1.5rem;">
-            <a href="${googleImages}" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;text-align:center;font-family:'Helvetica Neue',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#c8b89a;text-decoration:none;border:1px solid rgba(200,184,154,0.2);padding:0.45rem 0.5rem;">Search Images →</a>
-            <a href="${googleUrl}" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;text-align:center;font-family:'Helvetica Neue',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#c8b89a;text-decoration:none;border:1px solid rgba(200,184,154,0.2);padding:0.45rem 0.5rem;">Search the Web →</a>
-            <a href="${googleAI}" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;text-align:center;font-family:'Helvetica Neue',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#c8b89a;text-decoration:none;border:1px solid rgba(200,184,154,0.2);padding:0.45rem 0.5rem;">Ask AI about ${m.name} →</a>
+            <a href="${googleImages}" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;text-align:center;font-family:'Helvetica Neue',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#a8d4ff;text-decoration:none;border:1px solid rgba(168,212,255,0.2);padding:0.45rem 0.5rem;">Search Images →</a>
+            <a href="${googleUrl}" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;text-align:center;font-family:'Helvetica Neue',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#a8d4ff;text-decoration:none;border:1px solid rgba(168,212,255,0.2);padding:0.45rem 0.5rem;">Search the Web →</a>
+            <a href="${googleAI}" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;text-align:center;font-family:'Helvetica Neue',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#a8d4ff;text-decoration:none;border:1px solid rgba(168,212,255,0.2);padding:0.45rem 0.5rem;">Ask AI about ${m.name} →</a>
           </div>
         </div>
       </div>
-      <a href="${m.rank === 1 ? 'https://thecommercialmale.com/' : m.rank === 2 ? 'https://www.houseofsalisbury.com/michaelflinn' : m.rank === 3 ? 'https://en.wikipedia.org/wiki/Mark_Vanderloo' : m.rank === 4 ? 'https://www.instagram.com/seanopry55/?hl=en' : wikiPages.has(wikiSlug(m.name)) ? `wiki/${wikiSlug(m.name)}.html` : googleUrl}" target="_blank" rel="noopener noreferrer" class="name" style="color:#ddd;text-decoration:none;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:1px;display:inline-block;margin-bottom:0.4rem;">${m.name}</a>
+      <a href="${m.rank === 1 ? 'https://thecommercialmale.com/' : m.rank === 2 ? 'https://www.houseofsalisbury.com/michaelflinn' : m.rank === 3 ? 'https://en.wikipedia.org/wiki/Mark_Vanderloo' : m.rank === 4 ? 'https://www.instagram.com/seanopry55/?hl=en' : wikiPages.has(wikiSlug(m.name)) ? `wiki/${wikiSlug(m.name)}.html` : googleUrl}" target="_blank" rel="noopener noreferrer" class="name" style="color:#a8d4ff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:1px;display:inline-block;margin-bottom:0.4rem;">${m.name}</a>
       <div class="campaigns">${m.campaigns}</div>
       <button class="view-profile-btn" onclick="showProfile(${m.rank})">View profile →</button>
     </div>
