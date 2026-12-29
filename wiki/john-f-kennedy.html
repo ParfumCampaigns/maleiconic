@@ -365,8 +365,9 @@ h2 { overflow: hidden; }
 .names { columns: 3; padding-left: 22px; }
 .names li { margin-bottom: 8px; }
 @media(max-width: 800px) { .names { columns: 2; } }
-.story-pic{margin:22px 0;}
-.story-pic img{display:block;width:100%;max-width:525px;height:auto;}
+.story-pic{margin:22px 0;display:flex;gap:12px;align-items:flex-start;}
+.story-pic img{display:block;min-width:0;width:100%;height:auto;}
+@media(max-width:640px){.story-pic{flex-direction:column;}.story-pic img{flex:none !important;}}
 </style>
 <script type="application/ld+json">
 {
@@ -489,7 +490,8 @@ a, a:visited, a:hover, a:focus, a:active { color: #0645ad !important; text-decor
 
 <section id="dallas"><h2>November 22, 1963</h2>
 <p>It was a bright day in Dallas and the top was off the car. He was shot as it passed through Dealey Plaza, with his wife beside him. He was 46.<sup><a href="#references">[1]</a></sup></p>
-<div class="story-pic"><img src="https://maleiconic.com/wiki/john-f-kennedy-images/john-f-kennedy-limousine-dallas-november-22-1963.jpg" width="525" height="380" loading="lazy" alt="President John F. Kennedy's limousine in Dallas on November 22, 1963, with a Secret Service agent climbing over the trunk"></div>
+<div class="story-pic"><img src="https://maleiconic.com/wiki/john-f-kennedy-images/secret-service-agent-kennedy-limousine-dallas-november-22-1963.jpg" width="738" height="414" loading="lazy" style="flex:1.783" alt="Secret Service agent on the back of President John F. Kennedy's limousine, license plate GG 300, Dallas, November 22, 1963">
+<img style="flex:1.382" src="https://maleiconic.com/wiki/john-f-kennedy-images/john-f-kennedy-limousine-dallas-november-22-1963.jpg" width="525" height="380" loading="lazy" alt="President John F. Kennedy's limousine in Dallas on November 22, 1963, with a Secret Service agent climbing over the trunk"></div>
 <p>Lee Harvey Oswald was arrested that afternoon. Two days later, before there could be a trial, Jack Ruby shot him dead.<sup><a href="#references">[1]</a></sup> Kennedy is buried at Arlington, under a flame that does not go out.</p>
 </section>
 
