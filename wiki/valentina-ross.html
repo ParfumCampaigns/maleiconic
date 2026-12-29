@@ -363,13 +363,21 @@ p {
     margin-left: 13px;
   }
 
+  .infobox table {
+    table-layout: fixed;
+  }
+
   .infobox td {
     padding: 5px;
     font-size: 12px;
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
 
   .infobox td:first-child {
-    width: 75px;
+    width: 80px;
+    padding-right: 0;
+    font-size: 10px;
   }
 }
 </style>
