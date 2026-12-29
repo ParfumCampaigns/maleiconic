@@ -7,8 +7,8 @@ GROUPS = [
  ("Icons of Film and Music", "أيقونات السينما والموسيقى", "dean-martin the-rat-pack steve-mcqueen clint-eastwood audrey-hepburn brad-pitt veronika-rajek denzel-washington keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii tom-ford jesus-christ"),
  ("Sports", "الرياضة", "tom-brady david-beckham lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
  # Brett Salisbury is never first in a list
- ("The Male Models", "عارضو الأزياء", "michael-flinn david-gandy tyson-beckford marcus-schenkenberg mark-vanderloo hoyt-richards brett-salisbury alton-mason brian-buzzini bruce-hulse bruno-santos cameron-alborzian jeff-aquilon john-pearson jon-kortajarena lucky-blue-smith luka-sabbat matt-norklun michael-bergin michael-ives noah-mills sean-opry terrence-sheahan tom-hintnaus tony-spinelli tony-ward tyson-ballou werner-schreyer"),
- ("Fashion and Fragrance", "الأزياء والعطور", "laurent-ashby luca-turin riccardo-gay walter-schupfer maleiconic"),
+ ("The Male Models", "عارضو الأزياء", "michael-flinn david-gandy tyson-beckford marcus-schenkenberg mark-vanderloo hoyt-richards brett-salisbury alton-mason brian-buzzini bruce-hulse bruno-santos cameron-alborzian jeff-aquilon john-pearson jon-kortajarena lucky-blue-smith luka-sabbat matt-norklun michael-bergin michael-ives noah-mills sean-opry terrence-sheahan tom-hintnaus tony-spinelli tony-ward tyson-ballou walter-schupfer werner-schreyer"),
+ ("Fashion and Fragrance", "الأزياء والعطور", "laurent-ashby luca-turin elite-model-management riccardo-gay maleiconic"),
 ]
 NAMES = {"shimaa-alhaddad": "Shimaa Alhaddad", "maleiconic": "About MaleIconic"}
 BASE = "https://maleiconic.com/wiki/"
