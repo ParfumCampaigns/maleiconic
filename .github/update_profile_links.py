@@ -1,0 +1,62 @@
+"""Rebuilds the "More on MaleIconic" list at the bottom of every page in wiki/.
+To add a new page: put its file name (without .html) in one of the groups below, then run this from the repo root."""
+import glob, html, os, re, sys
+
+GROUPS = [
+ ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-sloan"),
+ ("Icons of Film and Music", "أيقونات السينما والموسيقى", "dean-martin the-rat-pack steve-mcqueen clint-eastwood audrey-hepburn brad-pitt veronika-rajek denzel-washington keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii tom-ford jesus-christ"),
+ ("Sports", "الرياضة", "tom-brady david-beckham lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
+ # Brett Salisbury is never first in a list
+ ("The Male Models", "عارضو الأزياء", "michael-flinn david-gandy tyson-beckford marcus-schenkenberg mark-vanderloo hoyt-richards brett-salisbury alton-mason brian-buzzini bruce-hulse bruno-santos cameron-alborzian jeff-aquilon john-pearson jon-kortajarena lucky-blue-smith luka-sabbat matt-norklun michael-bergin michael-ives noah-mills sean-opry terrence-sheahan tom-hintnaus tony-spinelli tony-ward tyson-ballou werner-schreyer"),
+ ("Fashion and Fragrance", "الأزياء والعطور", "laurent-ashby luca-turin riccardo-gay walter-schupfer maleiconic"),
+]
+NAMES = {"shimaa-alhaddad": "Shimaa Alhaddad", "maleiconic": "About MaleIconic"}
+BASE = "https://maleiconic.com/wiki/"
+START, END = "<!-- profile-links:start -->", "<!-- profile-links:end -->"
+CSS = ("<style>.mi-more{clear:both;margin-top:35px}.mi-more ul{columns:3;column-gap:28px;margin:8px 0 20px;padding-left:22px;list-style:disc}"
+       ".mi-more li{margin:0 0 8px;break-inside:avoid}.mi-more li a{font-weight:normal}.mi-more[dir=rtl] ul{padding-left:0;padding-right:22px}"
+       "@media(max-width:800px){.mi-more ul{columns:2}}</style>")
+
+pages = {os.path.basename(f)[:-5]: f for f in glob.glob("wiki/*.html")}
+text = {k: open(f, encoding="utf-8", newline="").read() for k, f in pages.items()}
+listed = [k for g in GROUPS for k in g[2].split()]
+if sorted(listed) != sorted(pages):
+    sys.exit(f"Groups and pages do not match: {sorted(set(listed) ^ set(pages))}")
+
+def name(k):
+    if k in NAMES: return NAMES[k]
+    h = re.search(r"<h1[^>]*>(.*?)</h1>", text[k], re.S)[1]
+    h = re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", h))).strip()
+    return re.sub(r" \(model\)$", "", h.split(":")[0].strip())
+names = {k: name(k) for k in listed}
+
+def block(me, heading=True):
+    ar = me == "shimaa-alhaddad"
+    groups = sorted(GROUPS, key=lambda g: me not in g[2].split())      # the page's own group comes first
+    out = [START, f'<div class="mi-more"{" dir=rtl" if ar else ""}{" id=more" if heading else ""}>', CSS]
+    if heading: out.append("<h2>المزيد على MaleIconic</h2>" if ar else "<h2>More on MaleIconic</h2>")
+    for en, arabic, ks in groups:
+        ks = [k for k in ks.split() if k != me]
+        out += [f"<h3>{arabic if ar else en}</h3>", "<ul>"] + [f'<li><a href="{BASE}{k}.html"{" dir=ltr" if ar else ""}>{html.escape(names[k])}</a></li>' for k in ks] + ["</ul>"]
+    return "\n".join(out + ["</div>", END])
+
+def place(k, s):
+    if START in s:
+        a, z = s.index(START), s.index(END) + len(END)
+        return s[:a] + block(k, "id=more" in s[a:z]) + s[z:]
+    if k == "dramond-cole":                                            # these two keep their own heading and intro
+        s = re.sub(r'<section id="house-of-salisbury"><h3>.*?</section>\s*', "", s, count=1, flags=re.S)
+        return re.sub(r'<div class="archive-grid">.*?</div>', lambda m: block(k, False), s, count=1, flags=re.S)
+    if k == "carter-reed":
+        return re.sub(r'<ul class="related-profiles">.*?</ul>', lambda m: block(k, False), s, count=1, flags=re.S)
+    m = re.search(r'<section[^>]*>\s*<h2>More on MaleIconic</h2>.*?</section>', s, re.S)
+    if m: return s[:m.start()] + block(k) + s[m.end():]
+    for mark in ('<div class="categories', '<div class="page-footer"', '<div class="references"', '<div class="clear"></div>', '</main>', '<footer'):
+        i = s.rfind(mark)
+        if i > 0: return s[:i] + block(k) + "\n\n" + s[i:]
+    sys.exit("No place found on " + k)
+
+for k in listed:
+    new = place(k, text[k])
+    if new != text[k]: open(pages[k], "w", encoding="utf-8", newline="").write(new)
+print(len(listed), "pages done")
