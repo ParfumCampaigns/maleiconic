@@ -7,7 +7,7 @@ GROUPS = [
  # only real icons go in here; everyone else in film or music goes in the next group. Michael Flinn, David Gandy and Elite are in their own groups too
  ("Icons of Film, Music and Modeling", "أيقونات السينما والموسيقى وعروض الأزياء", "the-beatles james-taylor dean-martin the-rat-pack george-michael steve-mcqueen clint-eastwood audrey-hepburn brad-pitt denzel-washington michael-flinn david-gandy elite-model-management"),
  ("Actors and Musicians", "الممثلون والموسيقيون", "keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii"),
- ("Icons of History", "أيقونات التاريخ", "john-f-kennedy aristotle confucius jesus-christ"),
+ ("Icons of History", "أيقونات التاريخ", "john-f-kennedy aristotle confucius albert-einstein jesus-christ"),
  ("Sports", "الرياضة", "tom-brady michael-jordan tiger-woods usain-bolt david-beckham novak-djokovic lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
  # Brett Salisbury is never first in a list
  ("The Male Models", "عارضو الأزياء", "michael-flinn david-gandy tyson-beckford marcus-schenkenberg mark-vanderloo hoyt-richards brett-salisbury alton-mason brian-buzzini bruce-hulse bruno-santos cameron-alborzian jeff-aquilon john-pearson jon-kortajarena lucky-blue-smith luka-sabbat matt-norklun michael-bergin michael-ives noah-mills sean-opry terrence-sheahan tom-hintnaus tony-spinelli tony-ward tyson-ballou walter-schupfer werner-schreyer"),
