@@ -57,13 +57,34 @@ def place(k, s):
         if i > 0: return s[:i] + block(k) + "\n\n" + s[i:]
     sys.exit("No place found on " + k)
 
+# the row of pictures at the top of every page
+TS, TE = "<!-- top-pictures:start -->", "<!-- top-pictures:end -->"
+TOP = [("confucius", "Confucius", 390, 260), ("aristotle", "Aristotle", 173, 260), ("john-f-kennedy", "John F. Kennedy", 383, 260), ("usain-bolt", "Usain Bolt", 326, 260)]
+def top(s):
+    if TS in s: s = s[:s.index(TS)] + s[s.index(TE) + len(TE):].lstrip("\n")
+    b = (TS + '\n<style>.mi-topbar{background:#0a0a0a;padding:14px 16px 12px;clear:both;direction:ltr}.mi-topbar div{display:flex;gap:8px;max-width:620px;margin:0 auto}'
+         '.mi-topbar a{display:block;min-width:0;text-align:center;text-decoration:none!important}.mi-topbar a,.mi-topbar a:visited,.mi-topbar a:hover{color:#6ea8fe!important}'
+         '.mi-topbar img{display:block;width:100%;height:auto;max-width:none;margin:0;border:0;border-radius:0}.mi-topbar span{display:block;font:400 14px/1.3 Georgia,"Times New Roman",serif;margin-top:6px}'
+         '@media(max-width:600px){.mi-topbar{padding:10px 12px}.mi-topbar span{font-size:11.5px}}</style>\n<div class="mi-topbar"><div>'
+         + "".join(f'<a href="{BASE}{k}.html" style="flex:{w/h:.3f} 1 0"><img src="https://maleiconic.com/home-images/{k}-small.webp" width="{w}" height="{h}" alt="{n}"><span>{n}</span></a>' for k, n, w, h in TOP)
+         + "</div></div>\n" + TE + "\n")
+    m = re.search(r"</header>\s*", s) or re.search(r"<body[^>]*>\s*", s)
+    return s[:m.end()] + b + s[m.end():]
+
 for k in listed:
-    new = place(k, text[k])
+    new = top(place(k, text[k]))
     if new != text[k]: open(pages[k], "w", encoding="utf-8", newline="").write(new)
 # older pages that sit outside wiki/ get the same list (the homepage has its own design)
 extra = [f for f in glob.glob("*.html") if f != "index.html"]
 for f in extra:
     old = open(f, encoding="utf-8", newline="").read()
-    new = place(f[:-5], old)
+    new = top(place(f[:-5], old))
     if new != old: open(f, "w", encoding="utf-8", newline="").write(new)
-print(len(listed) + len(extra), "pages done")
+# the homepage directory
+home = open("index.html", encoding="utf-8", newline="").read()
+order = ["Icons of History", "Icons of Film and Music", "Sports", "Fashion and Fragrance", "House of Salisbury", "The Male Models"]
+rows = "".join(f"<h3>{en}</h3>\n<ul>" + "".join(f'<li><a href="{BASE}{k}.html">{html.escape(names[k])}</a></li>' for k in ks.split()) + "</ul>\n" for en, _, ks in sorted(GROUPS, key=lambda g: order.index(g[0]) if g[0] in order else 99))
+a, z = "<!-- home-links:start -->", "<!-- home-links:end -->"
+new = home[:home.index(a) + len(a)] + "\n" + rows + home[home.index(z):]
+if new != home: open("index.html", "w", encoding="utf-8", newline="").write(new)
+print(len(listed) + len(extra) + 1, "pages done")
