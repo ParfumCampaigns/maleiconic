@@ -59,13 +59,13 @@ def place(k, s):
 
 # the row of pictures at the top of every page
 TS, TE = "<!-- top-pictures:start -->", "<!-- top-pictures:end -->"
-TOP = [("confucius", "Confucius", 390, 260), ("aristotle", "Aristotle", 173, 260), ("john-f-kennedy", "John F. Kennedy", 383, 260), ("usain-bolt", "Usain Bolt", 326, 260), ("giorgio-armani", "Giorgio Armani", 260, 260)]
+TOP = [("confucius", "Confucius", 390, 260), ("aristotle", "Aristotle", 173, 260), ("john-f-kennedy", "John F. Kennedy", 383, 260), ("usain-bolt", "Usain Bolt", 326, 260), ("giorgio-armani", "Giorgio Armani", 260, 260), ("the-beatles", "The Beatles", 463, 260)]
 def top(s):
     if TS in s: s = s[:s.index(TS)] + s[s.index(TE) + len(TE):].lstrip("\n")
-    b = (TS + '\n<style>.mi-topbar{background:#0a0a0a;padding:14px 16px 12px;clear:both;direction:ltr}.mi-topbar div{display:flex;gap:8px;max-width:750px;margin:0 auto}'
+    b = (TS + '\n<style>.mi-topbar{background:#0a0a0a;padding:14px 16px 12px;clear:both;direction:ltr}.mi-topbar div{display:flex;gap:8px;max-width:980px;margin:0 auto}'
          '.mi-topbar a{display:block;min-width:0;text-align:center;text-decoration:none!important}.mi-topbar a,.mi-topbar a:visited,.mi-topbar a:hover{color:#6ea8fe!important}'
          '.mi-topbar img{display:block;width:100%;height:auto;max-width:none;margin:0;border:0;border-radius:0}.mi-topbar span{display:block;font:400 14px/1.3 Georgia,"Times New Roman",serif;margin-top:6px}'
-         '@media(max-width:600px){.mi-topbar{padding:10px 12px}.mi-topbar span{font-size:11.5px}}</style>\n<div class="mi-topbar"><div>'
+         '@media(max-width:600px){.mi-topbar{padding:10px 12px}.mi-topbar span{font-size:12px;margin-top:4px}.mi-topbar div{flex-wrap:wrap;row-gap:8px}.mi-topbar a:nth-child(1){flex:0 0 calc((100% - 17px)*0.4123)!important}.mi-topbar a:nth-child(2){flex:0 0 calc((100% - 17px)*0.1829)!important}.mi-topbar a:nth-child(3){flex:0 0 calc((100% - 17px)*0.4049)!important}.mi-topbar a:nth-child(4){flex:0 0 calc((100% - 17px)*0.3106)!important}.mi-topbar a:nth-child(5){flex:0 0 calc((100% - 17px)*0.2477)!important}.mi-topbar a:nth-child(6){flex:0 0 calc((100% - 17px)*0.4416)!important}}</style>\n<div class="mi-topbar"><div>'
          + "".join(f'<a href="{BASE}{k}.html" style="flex:{w/h:.3f} 1 0"><img src="https://maleiconic.com/home-images/{k}-small.webp" width="{w}" height="{h}" alt="{n}"><span>{n}</span></a>' for k, n, w, h in TOP)
          + "</div></div>\n" + TE + "\n")
     m = re.search(r"</header>\s*", s) or re.search(r"<body[^>]*>\s*", s)
