@@ -9,8 +9,8 @@ GROUPS = [
  ("Actors and Musicians", "الممثلون والموسيقيون", "keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii"),
  ("Icons of History", "أيقونات التاريخ", "john-f-kennedy aristotle confucius albert-einstein jesus-christ"),
  ("Sports", "الرياضة", "tom-brady michael-jordan tiger-woods usain-bolt david-beckham novak-djokovic lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
- # Brett Salisbury is never first in a list
- ("The Male Models", "عارضو الأزياء", "michael-flinn david-gandy tyson-beckford marcus-schenkenberg mark-vanderloo hoyt-richards brett-salisbury alton-mason brian-buzzini bruce-hulse bruno-santos cameron-alborzian jeff-aquilon john-pearson jon-kortajarena lucky-blue-smith luka-sabbat matt-norklun michael-bergin michael-ives noah-mills ric-arango sean-opry terrence-sheahan tom-hintnaus tony-spinelli tony-ward tyson-ballou walter-schupfer werner-schreyer top-25-male-models-ever"),
+ # Brett Salisbury is never first in a list. The male models go alphabetically by last name, with the Top 25 page at the end
+ ("The Male Models", "عارضو الأزياء", "cameron-alborzian jeff-aquilon ric-arango tyson-ballou tyson-beckford michael-bergin brian-buzzini michael-flinn david-gandy tom-hintnaus bruce-hulse michael-ives jon-kortajarena alton-mason noah-mills matt-norklun sean-opry john-pearson hoyt-richards luka-sabbat brett-salisbury bruno-santos marcus-schenkenberg werner-schreyer walter-schupfer terrence-sheahan lucky-blue-smith tony-spinelli mark-vanderloo tony-ward top-25-male-models-ever"),
  ("Fashion and Fragrance", "الأزياء والعطور", "giorgio-armani tom-ford laurent-ashby heather-bam veronika-rajek luca-turin aventus elite-model-management riccardo-gay maleiconic"),
 ]
 NAMES = {"shimaa-alhaddad": "Shimaa Alhaddad", "maleiconic": "About MaleIconic"}
