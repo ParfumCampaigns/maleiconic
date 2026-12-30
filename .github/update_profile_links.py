@@ -5,7 +5,7 @@ import glob, html, os, re, sys
 GROUPS = [
  ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova shea-katz oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-sloan"),
  # only real icons go in here; everyone else in film or music goes in the next group. Michael Flinn, David Gandy and Elite are in their own groups too
- ("Icons of Film, Music and Modeling", "أيقونات السينما والموسيقى وعروض الأزياء", "the-beatles james-taylor dean-martin the-rat-pack george-michael steve-mcqueen clint-eastwood audrey-hepburn brad-pitt denzel-washington michael-flinn david-gandy elite-model-management"),
+ ("Icons of Film, Music and Modeling", "أيقونات السينما والموسيقى وعروض الأزياء", "the-beatles james-taylor dean-martin the-rat-pack george-michael james-dean steve-mcqueen clint-eastwood audrey-hepburn brad-pitt denzel-washington michael-flinn david-gandy elite-model-management"),
  ("Actors and Musicians", "الممثلون والموسيقيون", "keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii"),
  ("Icons of History", "أيقونات التاريخ", "john-f-kennedy aristotle confucius albert-einstein jesus-christ"),
  ("Sports", "الرياضة", "tom-brady michael-jordan tiger-woods usain-bolt david-beckham novak-djokovic lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
