@@ -4,7 +4,7 @@ import glob, html, os, re, sys
 
 GROUPS = [
  ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova shea-katz oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-sloan"),
- ("Icons of Film and Music", "أيقونات السينما والموسيقى", "dean-martin the-rat-pack john-f-kennedy george-michael steve-mcqueen clint-eastwood audrey-hepburn brad-pitt veronika-rajek denzel-washington keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii tom-ford jesus-christ"),
+ ("Icons of Film and Music", "أيقونات السينما والموسيقى", "dean-martin the-rat-pack john-f-kennedy george-michael steve-mcqueen clint-eastwood audrey-hepburn brad-pitt veronika-rajek denzel-washington keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii tom-ford aristotle jesus-christ"),
  ("Sports", "الرياضة", "tom-brady michael-jordan tiger-woods usain-bolt david-beckham novak-djokovic lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
  # Brett Salisbury is never first in a list
  ("The Male Models", "عارضو الأزياء", "michael-flinn david-gandy tyson-beckford marcus-schenkenberg mark-vanderloo hoyt-richards brett-salisbury alton-mason brian-buzzini bruce-hulse bruno-santos cameron-alborzian jeff-aquilon john-pearson jon-kortajarena lucky-blue-smith luka-sabbat matt-norklun michael-bergin michael-ives noah-mills sean-opry terrence-sheahan tom-hintnaus tony-spinelli tony-ward tyson-ballou walter-schupfer werner-schreyer"),
