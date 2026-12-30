@@ -59,10 +59,10 @@ def place(k, s):
 
 # the row of pictures at the top of every page
 TS, TE = "<!-- top-pictures:start -->", "<!-- top-pictures:end -->"
-TOP = [("confucius", "Confucius", 390, 260), ("aristotle", "Aristotle", 173, 260), ("john-f-kennedy", "John F. Kennedy", 383, 260), ("usain-bolt", "Usain Bolt", 326, 260)]
+TOP = [("confucius", "Confucius", 390, 260), ("aristotle", "Aristotle", 173, 260), ("john-f-kennedy", "John F. Kennedy", 383, 260), ("usain-bolt", "Usain Bolt", 326, 260), ("giorgio-armani", "Giorgio Armani", 260, 260)]
 def top(s):
     if TS in s: s = s[:s.index(TS)] + s[s.index(TE) + len(TE):].lstrip("\n")
-    b = (TS + '\n<style>.mi-topbar{background:#0a0a0a;padding:14px 16px 12px;clear:both;direction:ltr}.mi-topbar div{display:flex;gap:8px;max-width:620px;margin:0 auto}'
+    b = (TS + '\n<style>.mi-topbar{background:#0a0a0a;padding:14px 16px 12px;clear:both;direction:ltr}.mi-topbar div{display:flex;gap:8px;max-width:750px;margin:0 auto}'
          '.mi-topbar a{display:block;min-width:0;text-align:center;text-decoration:none!important}.mi-topbar a,.mi-topbar a:visited,.mi-topbar a:hover{color:#6ea8fe!important}'
          '.mi-topbar img{display:block;width:100%;height:auto;max-width:none;margin:0;border:0;border-radius:0}.mi-topbar span{display:block;font:400 14px/1.3 Georgia,"Times New Roman",serif;margin-top:6px}'
          '@media(max-width:600px){.mi-topbar{padding:10px 12px}.mi-topbar span{font-size:11.5px}}</style>\n<div class="mi-topbar"><div>'
