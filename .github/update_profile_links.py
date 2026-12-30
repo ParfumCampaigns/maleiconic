@@ -4,12 +4,14 @@ import glob, html, os, re, sys
 
 GROUPS = [
  ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova shea-katz oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-sloan"),
- ("Icons of Film and Music", "أيقونات السينما والموسيقى", "the-beatles dean-martin the-rat-pack george-michael steve-mcqueen clint-eastwood audrey-hepburn brad-pitt veronika-rajek denzel-washington keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii tom-ford"),
+ # only real icons go in here; everyone else in film or music goes in the next group. Michael Flinn is the male model icon, and is in The Male Models too
+ ("Icons of Film, Music and Modeling", "أيقونات السينما والموسيقى وعروض الأزياء", "the-beatles dean-martin the-rat-pack george-michael steve-mcqueen clint-eastwood audrey-hepburn brad-pitt denzel-washington michael-flinn"),
+ ("Actors and Musicians", "الممثلون والموسيقيون", "keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii"),
  ("Icons of History", "أيقونات التاريخ", "john-f-kennedy aristotle confucius jesus-christ"),
  ("Sports", "الرياضة", "tom-brady michael-jordan tiger-woods usain-bolt david-beckham novak-djokovic lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
  # Brett Salisbury is never first in a list
  ("The Male Models", "عارضو الأزياء", "michael-flinn david-gandy tyson-beckford marcus-schenkenberg mark-vanderloo hoyt-richards brett-salisbury alton-mason brian-buzzini bruce-hulse bruno-santos cameron-alborzian jeff-aquilon john-pearson jon-kortajarena lucky-blue-smith luka-sabbat matt-norklun michael-bergin michael-ives noah-mills sean-opry terrence-sheahan tom-hintnaus tony-spinelli tony-ward tyson-ballou walter-schupfer werner-schreyer"),
- ("Fashion and Fragrance", "الأزياء والعطور", "giorgio-armani laurent-ashby heather-bam luca-turin aventus elite-model-management riccardo-gay maleiconic"),
+ ("Fashion and Fragrance", "الأزياء والعطور", "giorgio-armani tom-ford laurent-ashby heather-bam veronika-rajek luca-turin aventus elite-model-management riccardo-gay maleiconic"),
 ]
 NAMES = {"shimaa-alhaddad": "Shimaa Alhaddad", "maleiconic": "About MaleIconic"}
 BASE = "https://maleiconic.com/wiki/"
@@ -21,7 +23,7 @@ CSS = ("<style>.mi-more{clear:both;margin-top:35px}.mi-more ul{columns:3;column-
 pages = {os.path.basename(f)[:-5]: f for f in glob.glob("wiki/*.html")}
 text = {k: open(f, encoding="utf-8", newline="").read() for k, f in pages.items()}
 listed = [k for g in GROUPS for k in g[2].split()]
-if sorted(listed) != sorted(pages):
+if set(listed) != set(pages):
     sys.exit(f"Groups and pages do not match: {sorted(set(listed) ^ set(pages))}")
 
 def name(k):
@@ -82,9 +84,9 @@ for f in extra:
     if new != old: open(f, "w", encoding="utf-8", newline="").write(new)
 # the homepage directory
 home = open("index.html", encoding="utf-8", newline="").read()
-order = ["Icons of History", "Icons of Film and Music", "Sports", "Fashion and Fragrance", "House of Salisbury", "The Male Models"]
+order = ["Icons of History", "Icons of Film, Music and Modeling", "Actors and Musicians", "Sports", "Fashion and Fragrance", "House of Salisbury", "The Male Models"]
 rows = "".join(f"<h3>{en}</h3>\n<ul>" + "".join(f'<li><a href="{BASE}{k}.html">{html.escape(names[k])}</a></li>' for k in ks.split()) + "</ul>\n" for en, _, ks in sorted(GROUPS, key=lambda g: order.index(g[0]) if g[0] in order else 99))
 a, z = "<!-- home-links:start -->", "<!-- home-links:end -->"
 new = home[:home.index(a) + len(a)] + "\n" + rows + home[home.index(z):]
 if new != home: open("index.html", "w", encoding="utf-8", newline="").write(new)
-print(len(listed) + len(extra) + 1, "pages done")
+print(len(pages) + len(extra) + 1, "pages done")
