@@ -60,4 +60,10 @@ def place(k, s):
 for k in listed:
     new = place(k, text[k])
     if new != text[k]: open(pages[k], "w", encoding="utf-8", newline="").write(new)
-print(len(listed), "pages done")
+# older pages that sit outside wiki/ get the same list (the homepage has its own design)
+extra = [f for f in glob.glob("*.html") if f != "index.html"]
+for f in extra:
+    old = open(f, encoding="utf-8", newline="").read()
+    new = place(f[:-5], old)
+    if new != old: open(f, "w", encoding="utf-8", newline="").write(new)
+print(len(listed) + len(extra), "pages done")
