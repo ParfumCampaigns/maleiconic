@@ -3,7 +3,6 @@ To add a new page: put its file name (without .html) in one of the groups below,
 import glob, html, os, re, sys
 
 GROUPS = [
- ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova shea-katz oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-sloan"),
  # only real icons go in here; everyone else in film or music goes in the next group. Michael Flinn, David Gandy and Elite are in their own groups too
  ("Icons of Film, Music and Modeling", "أيقونات السينما والموسيقى وعروض الأزياء", "the-beatles james-taylor dean-martin the-rat-pack george-michael james-dean steve-mcqueen clint-eastwood audrey-hepburn brad-pitt denzel-washington michael-flinn david-gandy elite-model-management"),
  ("Actors and Musicians", "الممثلون والموسيقيون", "keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii"),
@@ -13,6 +12,8 @@ GROUPS = [
  # Brett Salisbury is never first in a list. The male models go alphabetically by last name, with the Top 25 page at the end
  ("The Male Models", "عارضو الأزياء", "cameron-alborzian jeff-aquilon ric-arango tyson-ballou tyson-beckford michael-bergin brian-buzzini michael-flinn david-gandy tom-hintnaus bruce-hulse michael-ives jon-kortajarena alton-mason noah-mills matt-norklun sean-opry john-pearson hoyt-richards luka-sabbat brett-salisbury bruno-santos marcus-schenkenberg werner-schreyer walter-schupfer terrence-sheahan lucky-blue-smith tony-spinelli mark-vanderloo tony-ward top-25-male-models-ever"),
  ("Fashion and Fragrance", "الأزياء والعطور", "giorgio-armani tom-ford laurent-ashby heather-bam veronika-rajek luca-turin aventus elite-model-management riccardo-gay maleiconic"),
+ # House of Salisbury always goes last, on every page
+ ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova shea-katz oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-sloan"),
 ]
 NAMES = {"shimaa-alhaddad": "Shimaa Alhaddad", "maleiconic": "About MaleIconic"}
 BASE = "https://maleiconic.com/wiki/"
@@ -36,7 +37,7 @@ names = {k: name(k) for k in listed}
 
 def block(me, heading=True):
     ar = me == "shimaa-alhaddad"
-    groups = sorted(GROUPS, key=lambda g: me not in g[2].split())      # the page's own group comes first
+    groups = sorted(GROUPS, key=lambda g: (g[0] == "House of Salisbury", me not in g[2].split()))      # the page's own group comes first, House of Salisbury always last
     out = [START, f'<div class="mi-more"{" dir=rtl" if ar else ""}{" id=more" if heading else ""}>', CSS]
     if heading: out.append("<h2>المزيد على MaleIconic</h2>" if ar else "<h2>More on MaleIconic</h2>")
     for en, arabic, ks in groups:
@@ -85,7 +86,7 @@ for f in extra:
     if new != old: open(f, "w", encoding="utf-8", newline="").write(new)
 # the homepage directory
 home = open("index.html", encoding="utf-8", newline="").read()
-order = ["Icons of History", "Icons of Film, Music and Modeling", "Actors and Musicians", "Sports", "Fashion and Fragrance", "House of Salisbury", "The Male Models"]
+order = ["Icons of History", "Icons of Film, Music and Modeling", "Actors and Musicians", "Sports", "Journalists and Media", "Fashion and Fragrance", "The Male Models", "House of Salisbury"]
 rows = "".join(f"<h3>{en}</h3>\n<ul>" + "".join(f'<li><a href="{BASE}{k}.html">{html.escape(names[k])}</a></li>' for k in ks.split()) + "</ul>\n" for en, _, ks in sorted(GROUPS, key=lambda g: order.index(g[0]) if g[0] in order else 99))
 a, z = "<!-- home-links:start -->", "<!-- home-links:end -->"
 new = home[:home.index(a) + len(a)] + "\n" + rows + home[home.index(z):]
