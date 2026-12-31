@@ -7,13 +7,13 @@ GROUPS = [
  ("Icons of Film, Music and Modeling", "أيقونات السينما والموسيقى وعروض الأزياء", "the-beatles james-taylor dean-martin the-rat-pack george-michael james-dean steve-mcqueen clint-eastwood audrey-hepburn brad-pitt denzel-washington michael-flinn david-gandy elite-model-management"),
  ("Actors and Musicians", "الممثلون والموسيقيون", "keanu-reeves henry-cavill channing-tatum mark-wahlberg alexander-skarsgard michele-morrone john-abraham eddie-cibrian ted-mcginley avicii"),
  ("Icons of History", "أيقونات التاريخ", "john-f-kennedy aristotle confucius albert-einstein jesus-christ"),
- ("Journalists and Media", "الصحفيون والإعلام", "siddharth-varadarajan hu-shuli cao-shuli"),
+ ("Journalists and Media", "الصحفيون والإعلام", "siddharth-varadarajan hu-shuli cao-shuli the-permanent"),
  ("Sports", "الرياضة", "tom-brady michael-jordan tiger-woods usain-bolt david-beckham novak-djokovic lionel-messi kelly-slater arch-manning aaron-rodgers stone-eby mark-estes"),
  # Brett Salisbury is never first in a list. The male models go alphabetically by last name, with the Top 25 page at the end
  ("The Male Models", "عارضو الأزياء", "cameron-alborzian jeff-aquilon ric-arango tyson-ballou tyson-beckford michael-bergin brian-buzzini michael-flinn david-gandy tom-hintnaus bruce-hulse michael-ives jon-kortajarena alton-mason noah-mills matt-norklun sean-opry john-pearson hoyt-richards luka-sabbat brett-salisbury bruno-santos marcus-schenkenberg werner-schreyer walter-schupfer terrence-sheahan lucky-blue-smith tony-spinelli mark-vanderloo tony-ward top-25-male-models-ever"),
  ("Fashion and Fragrance", "الأزياء والعطور", "giorgio-armani tom-ford laurent-ashby heather-bam veronika-rajek luca-turin aventus elite-model-management riccardo-gay maleiconic"),
  # House of Salisbury always goes last, on every page
- ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova shea-katz oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-sloan"),
+ ("House of Salisbury", "House of Salisbury", "valentina-ross daniela-novakova shea-katz oliva-van-hurst andrea-anderson candice-fox nia-andrews shimaa-alhaddad darius-miles dramond-cole carter-reed david-greenwood-jr roman-swank lucchese-family arjun-mehta house-of-salisbury-models house-of-salisbury-talent-scouts house-of-sloan"),
 ]
 NAMES = {"shimaa-alhaddad": "Shimaa Alhaddad", "maleiconic": "About MaleIconic"}
 BASE = "https://maleiconic.com/wiki/"
