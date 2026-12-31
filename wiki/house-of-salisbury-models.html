@@ -482,6 +482,18 @@ main figcaption a,
 a, a:visited, a:hover, a:focus, a:active { color: #0645ad !important; text-decoration: none !important; }
 .site-footer a, .site-footer a:visited, .site-footer a:hover { color: #6ea8fe !important; }
 .ten-series a, .ten-series a:visited, .ten-series a:hover { color: #6ea8fe !important; }
+.contract-gallery { gap: 5px; }
+.contract-gallery figure {
+  --h: 185;
+  padding: 0;
+  border: 0;
+  max-width: none;
+}
+.contract-gallery figcaption { padding: 4px 6px 6px; }
+@media (max-width: 720px) {
+  .contract-gallery { gap: 4px; }
+  .contract-gallery figure { --h: 150; padding: 0; }
+}
 </style>
 </head>
 
@@ -887,7 +899,8 @@ The best known faces of the house are <a href="https://maleiconic.com/wiki/valen
 </div>
 </div>
 
-<div class="gallery" id="women-gallery">
+<h3 id="contract-models">The Contract Models</h3>
+<div class="gallery contract-gallery">
   <figure style="--r:1.500">
     <img src="https://maleiconic.com/wiki/house-of-salisbury-models-images-3/alex-ashbury-house-of-salisbury-model.webp" width="1200" height="800" alt="Alex Ashbury lifting a black cat mask in front of a House of Salisbury wall, House of Salisbury model">
     <figcaption>Alex Ashbury</figcaption>
