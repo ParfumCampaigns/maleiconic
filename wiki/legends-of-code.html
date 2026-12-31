@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Real Legends of Coding: The Men Behind Every Web Page</title>
 <meta name="description" content="Tim Berners-Lee built the web. Håkon Wium Lie gave it style. Jeffrey Zeldman, Ethan Marcotte and Alexey Brodovitch did the rest. The story of the men behind every web page.">
-<meta name="keywords" content="The Real Legends of Coding, Legends of Code, Tim Berners-Lee, Håkon Wium Lie, Jeffrey Zeldman, Ethan Marcotte, Alexey Brodovitch, Bert Bos, who invented the web, who created CSS, responsive web design, web standards, Harper's Bazaar, history of web design, MaleIconic">
+<meta name="keywords" content="when did the internet start, ARPANET, first internet message, The Real Legends of Coding, Legends of Code, Tim Berners-Lee, Håkon Wium Lie, Jeffrey Zeldman, Ethan Marcotte, Alexey Brodovitch, Bert Bos, who invented the web, who created CSS, responsive web design, web standards, Harper's Bazaar, history of web design, MaleIconic">
 <meta name="author" content="James Conrad, MaleIconic">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#ffffff">
@@ -392,6 +392,11 @@ html{overflow-x:clip}body{overflow-x:clip}
 .hs{font:italic 24px/1.4 Georgia,"Times New Roman",serif;color:#fff;margin:22px 0 46px}
 .five{display:flex;gap:12px}.five a{flex:var(--r) 1 0;min-width:0;color:#6ea8fe;text-decoration:none}.five img{display:block;width:100%;height:auto;transition:transform .35s ease,box-shadow .35s ease}
 .five a:hover img,.five a:focus-visible img{transform:translateY(-8px);box-shadow:0 8px 0 #b08d4c}.five b{display:block;font:normal 18px/1.25 Georgia,"Times New Roman",serif;margin:16px 0 4px}.five i{display:block;font:normal 15px/1.3 Arial,Helvetica,sans-serif;color:#fff;margin:0 0 7px}.five em{display:block;font:bold 11px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#d9b56c}
+#net{clear:both;position:relative;background:#0b0b0b;box-shadow:0 0 0 100vmax #0b0b0b;clip-path:inset(0 -100vmax);color:#fff;padding:64px 0 48px;margin:64px 0 72px}#net h2{color:#fff;border-color:#3a342a;font-size:38px;line-height:1.15;padding-bottom:16px}#net p,#net h3{color:#fff}#net p{font-size:18px}#net h3{font-size:26px;margin-top:30px}#net sup a{color:#6ea8fe}#net .yr{color:#d9b56c}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin:26px 0 34px}.huge{font:normal clamp(110px,17vw,230px)/.9 Georgia,"Times New Roman",serif;color:#d9b56c;letter-spacing:-.03em;margin:0 0 18px}#net .two p{font:24px/1.4 Georgia,"Times New Roman",serif;margin:0}
+.term{background:#04140a;border:2px solid #1f5c36;padding:26px 28px 30px;font-family:"Courier New",Courier,monospace;color:#5dff9b}.term small{display:block;font-size:14px;line-height:1.5}.term span{display:flex;align-items:center;font-size:clamp(90px,12vw,150px);font-weight:bold;line-height:1;margin-top:26px}.term i{width:.5em;height:.72em;background:#5dff9b;margin-left:.12em;animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.term i{animation:none}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:30px 0}.steps div{border-top:3px solid #b08d4c;padding-top:14px;font:17px/1.5 Arial,Helvetica,sans-serif;color:#fff}.steps b{display:block;font:normal 40px/1.1 Georgia,"Times New Roman",serif;color:#d9b56c;margin:0 0 8px}
+@media(max-width:700px){.two,.steps{grid-template-columns:1fr;gap:26px}#net h2{font-size:30px}.huge{font-size:128px}}
 #web,#style,#fight,#fit,#eye{margin-top:64px}
 #web h2,#style h2,#fight h2,#fit h2,#eye h2{font-size:38px;line-height:1.15;padding-bottom:16px;margin-bottom:24px}
 .yr{display:block;font:bold 13px Arial,Helvetica,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#8a6d34;margin:0 0 10px}
@@ -435,7 +440,7 @@ blockquote{display:flow-root}
     "https://maleiconic.com/wiki/legends-of-code-images/alexey-brodovitch.webp"
    ],
    "datePublished": "2026-12-31T14:30:00+00:00",
-   "dateModified": "2026-12-31T17:00:00+00:00",
+   "dateModified": "2026-12-31T18:00:00+00:00",
    "inLanguage": "en",
    "articleSection": "Icons of History",
    "author": {
@@ -504,6 +509,14 @@ blockquote{display:flow-root}
    "@type": "FAQPage",
    "@id": "https://maleiconic.com/wiki/legends-of-code.html#faq",
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When did the internet start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In 1969. The first message went from UCLA to the Stanford Research Institute on October 29, 1969, over a network called ARPANET. By 1983 it had grown into the internet."
+     }
+    },
     {
      "@type": "Question",
      "name": "Who invented the World Wide Web?",
@@ -579,7 +592,18 @@ blockquote{display:flow-root}
 <p>They are <strong>Tim Berners-Lee</strong>, <strong>H&aring;kon Wium Lie</strong>, <strong>Jeffrey Zeldman</strong>, <strong>Ethan Marcotte</strong> and <strong>Alexey Brodovitch</strong>.</p>
 <div class="short"><h2>The short answer</h2>
 <p>Berners-Lee invented the web in 1989. Wium Lie proposed CSS, the language of how pages look, in 1994. Zeldman led the fight for one set of rules from 1998. Marcotte showed in 2010 how one page can fit every screen. Brodovitch set the style of the modern page at <em>Harper&rsquo;s Bazaar</em> from 1934.</p></div>
-<nav class="toc" aria-label="Contents"><div class="toc-title">Contents</div><ol><li><a href="#web">Tim Berners-Lee: the man who built the web</a></li><li><a href="#style">H&aring;kon Wium Lie: the man who gave it style</a></li><li><a href="#fight">Jeffrey Zeldman: the man who made them behave</a></li><li><a href="#fit">Ethan Marcotte: the man who made it fit your pocket</a></li><li><a href="#eye">Alexey Brodovitch: the eye behind the page</a></li><li><a href="#chart">How big is this, really?</a></li><li><a href="#see">See it for yourself</a></li><li><a href="#others">They didn&rsquo;t do it alone</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#questions">Questions people ask</a></li><li><a href="#references">References</a></li></ol></nav>
+<nav class="toc" aria-label="Contents"><div class="toc-title">Contents</div><ol><li><a href="#net">The internet is older than you think</a></li><li><a href="#web">Tim Berners-Lee: the man who built the web</a></li><li><a href="#style">H&aring;kon Wium Lie: the man who gave it style</a></li><li><a href="#fight">Jeffrey Zeldman: the man who made them behave</a></li><li><a href="#fit">Ethan Marcotte: the man who made it fit your pocket</a></li><li><a href="#eye">Alexey Brodovitch: the eye behind the page</a></li><li><a href="#chart">How big is this, really?</a></li><li><a href="#see">See it for yourself</a></li><li><a href="#others">They didn&rsquo;t do it alone</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#questions">Questions people ask</a></li><li><a href="#references">References</a></li></ol></nav>
+<section id="net"><h2><span class="yr">Before the web</span>The internet is older than you think</h2>
+<div class="two"><div><div class="huge">1969</div>
+<p>That is the year it started. Not the 1990s. Man had just walked on the moon.</p></div>
+<div class="term" role="img" aria-label="A computer screen showing the letters L and O"><small>UCLA to Stanford Research Institute<br>October 29, 1969, 10:30 p.m.</small><span>LO<i></i></span></div></div>
+<p>A UCLA student named <strong>Charley Kline</strong> sat down that night to log in to a computer about 350 miles away, at the <strong>Stanford Research Institute</strong>. He started typing the word &ldquo;login.&rdquo; Two letters made it. Then the system crashed.<sup><a href="#ref19">[19]</a></sup><sup><a href="#ref20">[20]</a></sup></p>
+<p>So the first message ever sent on what became the internet was <strong>&ldquo;LO.&rdquo;</strong> About an hour later they tried again, and it worked.<sup><a href="#ref20">[20]</a></sup></p>
+<h3 class="sub">What was it for?</h3>
+<p>Sharing computers. They filled whole rooms, and very few places had one. The Defense Department&rsquo;s research agency paid for a network, called <strong>ARPANET</strong>, so that a scientist in one place could use a machine in another. By the end of 1969 it joined four of them: UCLA, the Stanford Research Institute, UC Santa Barbara and the University of Utah.<sup><a href="#ref19">[19]</a></sup><sup><a href="#ref21">[21]</a></sup><sup><a href="#ref22">[22]</a></sup></p>
+<div class="steps"><div><b>1969</b>Four computers are connected. It is called ARPANET.</div><div><b>1983</b>Many networks join into one. Now it is the internet.<sup><a href="#ref21">[21]</a></sup></div><div><b>1989</b>Tim Berners-Lee thinks up the web, and the rest of us get to use it.</div></div>
+<p>For twenty years there was a network and no web. There were no websites and no browsers. Then came the first man on this page.</p>
+</section>
 <section id="web"><h2><span class="yr">England &middot; The Web &middot; 1989</span>Tim Berners-Lee: the man who built the web</h2>
 <img class="who" src="https://maleiconic.com/wiki/legends-of-code-images/tim-berners-lee.webp" width="503" height="609" alt="Tim Berners-Lee, inventor of the World Wide Web">
 <p>He was born in London on June 8, 1955, and computers were already the family business. His mother and father were both mathematicians who worked on the Ferranti Mark 1, one of the first computers ever sold. At Oxford, where he took a first in physics, he built a computer of his own around an old television set.<sup><a href="#ref2">[2]</a></sup></p>
@@ -655,9 +679,11 @@ blockquote{display:flow-root}
 </ul>
 </section>
 <section id="timeline"><h2>Timeline</h2>
-<ul class="film-list"><li><strong>1934</strong> Brodovitch becomes art director of <em>Harper&rsquo;s Bazaar</em>.</li><li><strong>1989</strong> March: Berners-Lee writes his proposal for the web.</li><li><strong>1990</strong> The first browser, server and website run at CERN.</li><li><strong>1993</strong> April 30: CERN gives the web to the world.</li><li><strong>1994</strong> October: Wium Lie publishes the first draft of CSS.</li><li><strong>1995</strong> Zeldman helps build the <em>Batman Forever</em> site.</li><li><strong>1996</strong> December: CSS becomes a standard.</li><li><strong>1998</strong> The Web Standards Project begins.</li><li><strong>2010</strong> May 25: Marcotte publishes &ldquo;Responsive Web Design.&rdquo;</li><li><strong>2012</strong> &ldquo;This is for everyone&rdquo; lights up the Olympic stadium.</li></ul>
+<ul class="film-list"><li><strong>1934</strong> Brodovitch becomes art director of <em>Harper&rsquo;s Bazaar</em>.</li><li><strong>1969</strong> October 29: the first message, &ldquo;LO,&rdquo; goes from UCLA to the Stanford Research Institute.</li><li><strong>1983</strong> ARPANET and the networks around it become the internet.</li><li><strong>1989</strong> March: Berners-Lee writes his proposal for the web.</li><li><strong>1990</strong> The first browser, server and website run at CERN.</li><li><strong>1993</strong> April 30: CERN gives the web to the world.</li><li><strong>1994</strong> October: Wium Lie publishes the first draft of CSS.</li><li><strong>1995</strong> Zeldman helps build the <em>Batman Forever</em> site.</li><li><strong>1996</strong> December: CSS becomes a standard.</li><li><strong>1998</strong> The Web Standards Project begins.</li><li><strong>2010</strong> May 25: Marcotte publishes &ldquo;Responsive Web Design.&rdquo;</li><li><strong>2012</strong> &ldquo;This is for everyone&rdquo; lights up the Olympic stadium.</li></ul>
 </section>
 <section id="questions"><h2>Questions people ask</h2>
+<h3 class="qa">When did the internet start?</h3>
+<p>In 1969. The first message went from UCLA to the Stanford Research Institute on October 29, 1969, over a network called ARPANET. By 1983 it had grown into the internet.</p>
 <h3 class="qa">Who invented the World Wide Web?</h3>
 <p>Tim Berners-Lee, a British scientist, in 1989, while he was working at CERN in Geneva.</p>
 <h3 class="qa">Is the web the same thing as the internet?</h3>
@@ -825,6 +851,10 @@ blockquote{display:flow-root}
 <li id="ref16">&ldquo;Alexey Brodovitch.&rdquo; Philadelphia Museum of Art. <a href="https://www.philamuseum.org/objects/153967" rel="noopener" target="_blank">https://www.philamuseum.org/objects/153967</a></li>
 <li id="ref17">&ldquo;Alexey Brodovitch.&rdquo; The Art Story. <a href="https://theartstory.org/amp/artist/brodovitch-alexey/" rel="noopener" target="_blank">https://theartstory.org/amp/artist/brodovitch-alexey/</a></li>
 <li id="ref18">&ldquo;6.3 billion people now online, yet digital divides persist.&rdquo; International Telecommunication Union, November 3, 2026. <a href="https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-facts-and-figures.aspx" rel="noopener" target="_blank">https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-facts-and-figures.aspx</a></li>
+<li id="ref19">&ldquo;The first message transmission.&rdquo; Leonard Kleinrock, ICANN, October 29, 2019. <a href="https://www.icann.org/en/blogs/details/the-first-message-transmission-29-10-2019-en" rel="noopener" target="_blank">https://www.icann.org/en/blogs/details/the-first-message-transmission-29-10-2019-en</a></li>
+<li id="ref20">&ldquo;How the internet got started with a simple hello.&rdquo; PBS NewsHour. <a href="https://www.pbs.org/newshour/science/internet-got-started-simple-hello" rel="noopener" target="_blank">https://www.pbs.org/newshour/science/internet-got-started-simple-hello</a></li>
+<li id="ref21">&ldquo;ARPANET.&rdquo; DARPA. <a href="https://www.darpa.mil/news/features/arpanet" rel="noopener" target="_blank">https://www.darpa.mil/news/features/arpanet</a></li>
+<li id="ref22">&ldquo;A brief history of the internet.&rdquo; Internet Society. <a href="https://www.internetsociety.org/internet/history-internet/brief-history/" rel="noopener" target="_blank">https://www.internetsociety.org/internet/history-internet/brief-history/</a></li>
 </ol></div>
 </main>
 <script>
