@@ -94,3 +94,15 @@ body.mm{background:#fff;max-width:none;margin:0;padding:0;font-family:Georgia,"T
 .mm-fig figcaption,.mm-two figcaption{font:italic 13px/1.5 Georgia,serif;color:#54595d;margin:10px 0 0;max-width:none}
 .mm-two{display:flex;gap:22px;align-items:flex-start;clear:both;margin:30px auto}.mm-two figure{margin:0;min-width:0}.mm-two img{display:block;width:100%;height:auto;max-width:100%;border:0}
 @media(max-width:700px){.mm-two{display:block;max-width:none!important}.mm-two figure{margin:0 0 24px}}
+
+/* small, tight pictures in the text */
+.mm-body .article-image-wrap,.mm-fig,.mm-fig.s{width:min(34%,260px)!important;max-width:260px;margin:6px 0 18px 32px}
+.mm-fig.l{margin:6px 32px 18px 0}
+.mm-two{justify-content:center;gap:18px;margin:22px auto;max-width:none!important;flex-wrap:wrap}
+.mm-two figure{flex:none!important;width:min-content!important;margin:0}
+.mm-two img{width:auto;max-width:none;height:min(280px,25vw)}
+.mm-fig figcaption,.mm-two figcaption,.mm-body .article-image-wrap .caption{font-size:12.5px;margin-top:8px}
+@media(max-width:700px){
+.mm-body .article-image-wrap,.mm-fig,.mm-fig.l,.mm-fig.s{float:none;width:min(62%,240px)!important;margin:10px auto 22px}
+.mm-two{display:flex;gap:14px}.mm-two figure{margin:0}.mm-two img{height:190px}
+}
