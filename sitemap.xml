@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://maleiconic.com/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://maleiconic.com/wiki/aaron-rodgers.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://maleiconic.com/wiki/albert-einstein.html</loc><lastmod>2027-01-02</lastmod></url>
@@ -104,7 +104,7 @@
   <url><loc>https://maleiconic.com/wiki/usain-bolt.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://maleiconic.com/wiki/valentina-ross.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://maleiconic.com/wiki/veronika-rajek.html</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://maleiconic.com/wiki/vincent-gallo.html</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://maleiconic.com/wiki/vincent-gallo-images/vincent-gallo-maleiconic.webp</image:loc></image:image><image:image><image:loc>https://maleiconic.com/wiki/vincent-gallo-images/vincent-gallo.webp</image:loc></image:image><image:image><image:loc>https://maleiconic.com/wiki/vincent-gallo-images/brown-bunny-vincent-gallo.webp</image:loc></image:image><image:image><image:loc>https://maleiconic.com/wiki/vincent-gallo-images/vincent-gallo-variety-magazine-accused.webp</image:loc></image:image><image:image><image:loc>https://maleiconic.com/wiki/vincent-gallo-images/donald-trump-vincent-gallo.webp</image:loc></image:image></url>
+  <url><loc>https://maleiconic.com/wiki/vincent-gallo.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://maleiconic.com/wiki/walter-schupfer.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://maleiconic.com/wiki/werner-schreyer.html</loc><lastmod>2027-01-02</lastmod></url>
 </urlset>
